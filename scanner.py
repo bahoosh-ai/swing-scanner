@@ -514,6 +514,12 @@ if __name__ == "__main__":
     ap.add_argument("--market", choices=list(MARKETS), default="us", help="us = S&P 500, tsx = S&P/TSX 60")
     a = ap.parse_args()
     res = run(offline=a.offline, limit=a.limit, market=a.market)
+    if not a.offline:
+        try:  # rebuild results/track_record.xlsx (never let the report break the scan)
+            import report
+            print("track record:", report.build())
+        except Exception as e:
+            print("track record not rebuilt:", e)
     print(json.dumps({k: res[k] for k in ("data_date", "universe_size", "signals_today")}, indent=2))
     for p in res["picks"]:
         print(f"{p['ticker']:6} {p['setup']:9} p={p['prob_profit']:.2f} close={p['last_close']} "
