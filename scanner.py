@@ -125,6 +125,23 @@ def load_universe(market: str = "us") -> pd.DataFrame:
     return df[["symbol", "yf", "name", "sector"]]
 
 
+def session_closed_cutoff() -> pd.Timestamp | None:
+    """If today's session hasn't closed yet (before 16:30 Toronto time on a weekday), return today's date:
+    any bar dated today is unfinished and must be dropped. Otherwise None."""
+    from zoneinfo import ZoneInfo
+    now = dt.datetime.now(ZoneInfo("America/Toronto"))
+    if now.weekday() < 5 and now.time() < dt.time(16, 30):
+        return pd.Timestamp(now.date())
+    return None
+
+
+def drop_unfinished_bar(d: pd.DataFrame) -> pd.DataFrame:
+    today = session_closed_cutoff()
+    if today is not None and len(d) and pd.Timestamp(d.index[-1]).normalize() >= today:
+        return d.iloc[:-1]
+    return d
+
+
 def fetch_prices(tickers: list[str]) -> dict[str, pd.DataFrame]:
     import yfinance as yf
 
@@ -137,6 +154,8 @@ def fetch_prices(tickers: list[str]) -> dict[str, pd.DataFrame]:
             try:
                 d = raw[t] if isinstance(raw.columns, pd.MultiIndex) else raw
                 d = d[["Open", "High", "Low", "Close", "Volume"]].dropna()
+                d.index = pd.DatetimeIndex(d.index).tz_localize(None)
+                d = drop_unfinished_bar(d)
                 if len(d) > 260:
                     out[t] = d
             except Exception:
@@ -424,6 +443,8 @@ def run(offline: bool = False, limit: int | None = None, market: str = "us") -> 
     os.makedirs(RESULTS, exist_ok=True)
     hist_path = os.path.join(RESULTS, f"{cfg['prefix']}history.csv")
     hist = update_history(prices, hist_path)
+    same_day = (hist["signal_date"] == str(data_date.date())) & (hist["status"] == "pending")
+    hist = hist[~same_day].reset_index(drop=True)
     for p in picks:
         if not ((hist["signal_date"] == str(data_date.date())) & (hist["ticker"] == p["ticker"])).any():
             hist.loc[len(hist)] = [str(data_date.date()), p["ticker"], p["setup"], p["last_close"],
