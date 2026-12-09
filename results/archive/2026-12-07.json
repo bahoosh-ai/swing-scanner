@@ -1,0 +1,264 @@
+{
+  "generated_utc": "2026-12-09 01:01",
+  "data_date": "2026-12-07",
+  "offline_test": false,
+  "universe_size": 500,
+  "signals_today": 11,
+  "market_regime": {
+    "spy_close": 721.14,
+    "spy_above_200d": false,
+    "note": "Caution: S&P 500 is below its 200-day average; long setups historically fail more often."
+  },
+  "rules": {
+    "entry": "next session open (or a limit near last close)",
+    "stop_atr": 2.0,
+    "target_atr": 3.0,
+    "max_hold_days": 15
+  },
+  "picks": [
+    {
+      "ticker": "APH",
+      "name": "Amphenol",
+      "sector": "Information Technology",
+      "setup": "dip",
+      "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
+      "last_close": 76.15,
+      "stop": 67.82,
+      "target": 88.65,
+      "reward_risk": 1.5,
+      "risk_pct": 10.94,
+      "max_hold_days": 15,
+      "prob_profit": 0.595,
+      "expected_return_pct": 2.02,
+      "stock_history": {
+        "trades": 29,
+        "win_rate": 0.655,
+        "avg_return_pct": 2.8,
+        "profit_factor": 2.89
+      },
+      "indicators": {
+        "rsi2": 9.6,
+        "rsi14": 46.8,
+        "pct_above_200d": 0.5,
+        "atr": 4.17
+      },
+      "next_earnings": "2027-01-27"
+    },
+    {
+      "ticker": "AFL",
+      "name": "Aflac",
+      "sector": "Financials",
+      "setup": "reclaim",
+      "setup_desc": "Pullback reclaim of 20-day EMA with MACD turning up",
+      "last_close": 124.88,
+      "stop": 120.11,
+      "target": 132.03,
+      "reward_risk": 1.5,
+      "risk_pct": 3.82,
+      "max_hold_days": 15,
+      "prob_profit": 0.582,
+      "expected_return_pct": 0.84,
+      "stock_history": {
+        "trades": 33,
+        "win_rate": 0.636,
+        "avg_return_pct": 1.13,
+        "profit_factor": 2.04
+      },
+      "indicators": {
+        "rsi2": 71.1,
+        "rsi14": 52.7,
+        "pct_above_200d": 7.2,
+        "atr": 2.38
+      },
+      "next_earnings": "2027-02-03"
+    },
+    {
+      "ticker": "FERG",
+      "name": "Ferguson Enterprises",
+      "sector": "Industrials",
+      "setup": "dip",
+      "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
+      "last_close": 253.37,
+      "stop": 238.1,
+      "target": 276.27,
+      "reward_risk": 1.5,
+      "risk_pct": 6.03,
+      "max_hold_days": 15,
+      "prob_profit": 0.568,
+      "expected_return_pct": 1.39,
+      "stock_history": {
+        "trades": 24,
+        "win_rate": 0.625,
+        "avg_return_pct": 1.94,
+        "profit_factor": 2.69
+      },
+      "indicators": {
+        "rsi2": 9.0,
+        "rsi14": 53.3,
+        "pct_above_200d": 7.7,
+        "atr": 7.63
+      },
+      "next_earnings": "2027-03-01"
+    }
+  ],
+  "runners_up": [
+    {
+      "ticker": "WRB",
+      "name": "W. R. Berkley Corporation",
+      "sector": "Financials",
+      "setup": "reclaim",
+      "setup_desc": "Pullback reclaim of 20-day EMA with MACD turning up",
+      "last_close": 77.16,
+      "stop": 74.18,
+      "target": 81.63,
+      "reward_risk": 1.5,
+      "risk_pct": 3.86,
+      "max_hold_days": 15,
+      "prob_profit": 0.577,
+      "expected_return_pct": 1.26,
+      "stock_history": {
+        "trades": 23,
+        "win_rate": 0.652,
+        "avg_return_pct": 1.96,
+        "profit_factor": 2.45
+      },
+      "indicators": {
+        "rsi2": 62.4,
+        "rsi14": 53.1,
+        "pct_above_200d": 10.4,
+        "atr": 1.49
+      },
+      "next_earnings": "2027-01-25"
+    },
+    {
+      "ticker": "VEEV",
+      "name": "Veeva Systems",
+      "sector": "Health Care",
+      "setup": "reclaim",
+      "setup_desc": "Pullback reclaim of 20-day EMA with MACD turning up",
+      "last_close": 280.92,
+      "stop": 258.71,
+      "target": 314.24,
+      "reward_risk": 1.5,
+      "risk_pct": 7.91,
+      "max_hold_days": 15,
+      "prob_profit": 0.564,
+      "expected_return_pct": 1.11,
+      "stock_history": {
+        "trades": 15,
+        "win_rate": 0.667,
+        "avg_return_pct": 2.04,
+        "profit_factor": 2.79
+      },
+      "indicators": {
+        "rsi2": 88.3,
+        "rsi14": 48.5,
+        "pct_above_200d": 27.6,
+        "atr": 11.11
+      }
+    },
+    {
+      "ticker": "BNY",
+      "name": "BNY Mellon",
+      "sector": "Financials",
+      "setup": "dip",
+      "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
+      "last_close": 143.59,
+      "stop": 136.55,
+      "target": 154.16,
+      "reward_risk": 1.5,
+      "risk_pct": 4.91,
+      "max_hold_days": 15,
+      "prob_profit": 0.552,
+      "expected_return_pct": 1.0,
+      "stock_history": {
+        "trades": 27,
+        "win_rate": 0.593,
+        "avg_return_pct": 1.28,
+        "profit_factor": 2.04
+      },
+      "indicators": {
+        "rsi2": 5.2,
+        "rsi14": 41.6,
+        "pct_above_200d": 1.1,
+        "atr": 3.52
+      }
+    },
+    {
+      "ticker": "IVZ",
+      "name": "Invesco",
+      "sector": "Financials",
+      "setup": "dip",
+      "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
+      "last_close": 28.61,
+      "stop": 26.6,
+      "target": 31.62,
+      "reward_risk": 1.5,
+      "risk_pct": 7.02,
+      "max_hold_days": 15,
+      "prob_profit": 0.518,
+      "expected_return_pct": 0.98,
+      "stock_history": {
+        "trades": 22,
+        "win_rate": 0.545,
+        "avg_return_pct": 1.3,
+        "profit_factor": 1.53
+      },
+      "indicators": {
+        "rsi2": 7.9,
+        "rsi14": 49.5,
+        "pct_above_200d": 3.0,
+        "atr": 1.0
+      }
+    },
+    {
+      "ticker": "DRI",
+      "name": "Darden Restaurants",
+      "sector": "Consumer Discretionary",
+      "setup": "dip",
+      "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
+      "last_close": 238.34,
+      "stop": 226.49,
+      "target": 256.12,
+      "reward_risk": 1.5,
+      "risk_pct": 4.97,
+      "max_hold_days": 15,
+      "prob_profit": 0.504,
+      "expected_return_pct": 0.45,
+      "stock_history": {
+        "trades": 25,
+        "win_rate": 0.52,
+        "avg_return_pct": 0.42,
+        "profit_factor": 1.23
+      },
+      "indicators": {
+        "rsi2": 5.3,
+        "rsi14": 57.1,
+        "pct_above_200d": 15.4,
+        "atr": 5.93
+      }
+    }
+  ],
+  "skipped_for_earnings": [],
+  "setup_stats_all_stocks": {
+    "dip": {
+      "trades": 10477,
+      "win_rate": 0.478,
+      "avg_return_pct": 0.5
+    },
+    "reclaim": {
+      "trades": 9357,
+      "win_rate": 0.461,
+      "avg_return_pct": 0.19
+    },
+    "breakout": {
+      "trades": 2096,
+      "win_rate": 0.481,
+      "avg_return_pct": 0.51
+    }
+  },
+  "track_record": {
+    "closed": 0
+  },
+  "disclaimer": "Historical hit rates of mechanical rules; not investment advice."
+}
