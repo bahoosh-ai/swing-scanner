@@ -64,6 +64,16 @@ MARKETS = {
 }
 
 
+def clean_symbols(df: pd.DataFrame) -> pd.DataFrame:
+    """Drop blank, missing or malformed ticker rows (e.g. empty rows in a scraped table)."""
+    df = df[df["symbol"].map(lambda s: isinstance(s, str))].copy()
+    df["symbol"] = df["symbol"].str.strip().str.upper()
+    df = df[df["symbol"].str.fullmatch(r"[A-Z][A-Z0-9]*(\.[A-Z0-9]+)*(\.TO)?")]
+    df["name"] = df["name"].fillna(df["symbol"]).astype(object)
+    df["sector"] = df["sector"].fillna("Unknown").astype(object)
+    return df.drop_duplicates("symbol").reset_index(drop=True)
+
+
 def load_tsx60() -> pd.DataFrame:
     df = None
     try:
@@ -82,6 +92,10 @@ def load_tsx60() -> pd.DataFrame:
                     break
     except Exception:
         df = None
+    if df is not None:
+        df = clean_symbols(df)
+        if len(df) < 50:          # table changed shape: don't trust it
+            df = None
     if df is None:
         df = pd.DataFrame([r.split(",") for r in TSX60_FALLBACK.split(";")],
                           columns=["symbol", "name", "sector"])
@@ -106,6 +120,7 @@ def load_universe(market: str = "us") -> pd.DataFrame:
             html = urllib.request.urlopen(req, timeout=30).read().decode()
             df = pd.read_html(io.StringIO(html))[0]
     df = df.rename(columns={"Symbol": "symbol", "Security": "name", "GICS Sector": "sector"})
+    df = clean_symbols(df)
     df["yf"] = df["symbol"].str.replace(".", "-", regex=False)
     return df[["symbol", "yf", "name", "sector"]]
 
@@ -321,7 +336,7 @@ def run(offline: bool = False, limit: int | None = None, market: str = "us") -> 
     uni = load_universe(market)
     if limit:
         uni = uni.head(limit)
-    tickers = uni["yf"].tolist()
+    tickers = [t for t in uni["yf"].tolist() if isinstance(t, str) and t]
     fetch = synthetic_prices if offline else fetch_prices
     prices = fetch(tickers + [cfg["benchmark"]])
     spy = prices.pop(cfg["benchmark"], None)
