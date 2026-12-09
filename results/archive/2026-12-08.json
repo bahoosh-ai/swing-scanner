@@ -1,0 +1,263 @@
+{
+  "generated_utc": "2026-12-09 12:47",
+  "data_date": "2026-12-08",
+  "offline_test": false,
+  "universe_size": 499,
+  "signals_today": 13,
+  "market_regime": {
+    "spy_close": 724.36,
+    "spy_above_200d": false,
+    "note": "Caution: S&P 500 is below its 200-day average; long setups historically fail more often."
+  },
+  "rules": {
+    "entry": "next session open (or a limit near last close)",
+    "stop_atr": 2.0,
+    "target_atr": 3.0,
+    "max_hold_days": 15
+  },
+  "picks": [
+    {
+      "ticker": "MPC",
+      "name": "Marathon Petroleum",
+      "sector": "Energy",
+      "setup": "dip",
+      "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
+      "last_close": 362.08,
+      "stop": 331.6,
+      "target": 407.8,
+      "reward_risk": 1.5,
+      "risk_pct": 8.42,
+      "max_hold_days": 15,
+      "prob_profit": 0.584,
+      "expected_return_pct": 2.05,
+      "stock_history": {
+        "trades": 35,
+        "win_rate": 0.629,
+        "avg_return_pct": 2.71,
+        "profit_factor": 2.25
+      },
+      "indicators": {
+        "rsi2": 5.3,
+        "rsi14": 38.6,
+        "pct_above_200d": 15.2,
+        "atr": 15.24
+      },
+      "next_earnings": "2027-02-02"
+    },
+    {
+      "ticker": "NTRS",
+      "name": "Northern Trust",
+      "sector": "Financials",
+      "setup": "reclaim",
+      "setup_desc": "Pullback reclaim of 20-day EMA with MACD turning up",
+      "last_close": 169.27,
+      "stop": 160.92,
+      "target": 181.8,
+      "reward_risk": 1.5,
+      "risk_pct": 4.93,
+      "max_hold_days": 15,
+      "prob_profit": 0.581,
+      "expected_return_pct": 1.13,
+      "stock_history": {
+        "trades": 21,
+        "win_rate": 0.667,
+        "avg_return_pct": 1.81,
+        "profit_factor": 2.14
+      },
+      "indicators": {
+        "rsi2": 66.4,
+        "rsi14": 49.4,
+        "pct_above_200d": 1.4,
+        "atr": 4.18
+      },
+      "next_earnings": "2027-01-21"
+    },
+    {
+      "ticker": "ILMN",
+      "name": "Illumina, Inc.",
+      "sector": "Health Care",
+      "setup": "reclaim",
+      "setup_desc": "Pullback reclaim of 20-day EMA with MACD turning up",
+      "last_close": 215.36,
+      "stop": 191.49,
+      "target": 251.16,
+      "reward_risk": 1.5,
+      "risk_pct": 11.08,
+      "max_hold_days": 15,
+      "prob_profit": 0.538,
+      "expected_return_pct": 1.12,
+      "stock_history": {
+        "trades": 9,
+        "win_rate": 0.667,
+        "avg_return_pct": 2.67,
+        "profit_factor": 2.04
+      },
+      "indicators": {
+        "rsi2": 71.4,
+        "rsi14": 48.3,
+        "pct_above_200d": 15.7,
+        "atr": 11.93
+      },
+      "next_earnings": "2027-02-04"
+    }
+  ],
+  "runners_up": [
+    {
+      "ticker": "CNC",
+      "name": "Centene Corporation",
+      "sector": "Health Care",
+      "setup": "dip",
+      "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
+      "last_close": 61.53,
+      "stop": 55.54,
+      "target": 70.52,
+      "reward_risk": 1.5,
+      "risk_pct": 9.74,
+      "max_hold_days": 15,
+      "prob_profit": 0.52,
+      "expected_return_pct": 0.87,
+      "stock_history": {
+        "trades": 18,
+        "win_rate": 0.556,
+        "avg_return_pct": 1.17,
+        "profit_factor": 1.5
+      },
+      "indicators": {
+        "rsi2": 7.3,
+        "rsi14": 37.7,
+        "pct_above_200d": 5.0,
+        "atr": 3.0
+      }
+    },
+    {
+      "ticker": "ALLE",
+      "name": "Allegion",
+      "sector": "Industrials",
+      "setup": "dip",
+      "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
+      "last_close": 188.11,
+      "stop": 179.78,
+      "target": 200.61,
+      "reward_risk": 1.5,
+      "risk_pct": 4.43,
+      "max_hold_days": 15,
+      "prob_profit": 0.517,
+      "expected_return_pct": 0.41,
+      "stock_history": {
+        "trades": 24,
+        "win_rate": 0.542,
+        "avg_return_pct": 0.34,
+        "profit_factor": 1.18
+      },
+      "indicators": {
+        "rsi2": 6.7,
+        "rsi14": 53.2,
+        "pct_above_200d": 23.2,
+        "atr": 4.17
+      }
+    },
+    {
+      "ticker": "EVRG",
+      "name": "Evergy",
+      "sector": "Utilities",
+      "setup": "dip",
+      "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
+      "last_close": 86.37,
+      "stop": 83.75,
+      "target": 90.3,
+      "reward_risk": 1.5,
+      "risk_pct": 3.03,
+      "max_hold_days": 15,
+      "prob_profit": 0.517,
+      "expected_return_pct": 0.3,
+      "stock_history": {
+        "trades": 24,
+        "win_rate": 0.542,
+        "avg_return_pct": 0.18,
+        "profit_factor": 1.14
+      },
+      "indicators": {
+        "rsi2": 5.5,
+        "rsi14": 49.6,
+        "pct_above_200d": 5.4,
+        "atr": 1.31
+      }
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Amazon",
+      "sector": "Consumer Discretionary",
+      "setup": "reclaim",
+      "setup_desc": "Pullback reclaim of 20-day EMA with MACD turning up",
+      "last_close": 259.43,
+      "stop": 241.39,
+      "target": 286.48,
+      "reward_risk": 1.5,
+      "risk_pct": 6.95,
+      "max_hold_days": 15,
+      "prob_profit": 0.51,
+      "expected_return_pct": 0.32,
+      "stock_history": {
+        "trades": 26,
+        "win_rate": 0.538,
+        "avg_return_pct": 0.4,
+        "profit_factor": 1.16
+      },
+      "indicators": {
+        "rsi2": 75.4,
+        "rsi14": 51.8,
+        "pct_above_200d": 4.6,
+        "atr": 9.02
+      }
+    },
+    {
+      "ticker": "AEE",
+      "name": "Ameren",
+      "sector": "Utilities",
+      "setup": "dip",
+      "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
+      "last_close": 111.82,
+      "stop": 108.32,
+      "target": 117.08,
+      "reward_risk": 1.5,
+      "risk_pct": 3.13,
+      "max_hold_days": 15,
+      "prob_profit": 0.505,
+      "expected_return_pct": 0.58,
+      "stock_history": {
+        "trades": 19,
+        "win_rate": 0.526,
+        "avg_return_pct": 0.64,
+        "profit_factor": 1.56
+      },
+      "indicators": {
+        "rsi2": 4.6,
+        "rsi14": 51.2,
+        "pct_above_200d": 3.7,
+        "atr": 1.75
+      }
+    }
+  ],
+  "skipped_for_earnings": [],
+  "setup_stats_all_stocks": {
+    "dip": {
+      "trades": 10467,
+      "win_rate": 0.478,
+      "avg_return_pct": 0.51
+    },
+    "reclaim": {
+      "trades": 9350,
+      "win_rate": 0.461,
+      "avg_return_pct": 0.19
+    },
+    "breakout": {
+      "trades": 2094,
+      "win_rate": 0.481,
+      "avg_return_pct": 0.51
+    }
+  },
+  "track_record": {
+    "closed": 0
+  },
+  "disclaimer": "Historical hit rates of mechanical rules; not investment advice."
+}

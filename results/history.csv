@@ -1,4 +1,7 @@
 signal_date,ticker,setup,signal_close,stop,target,status,entry,exit,exit_date,ret
-2026-12-07,APH,dip,76.15,67.82,88.65,pending,,,,
-2026-12-07,AFL,reclaim,124.88,120.11,132.03,pending,,,,
-2026-12-07,FERG,dip,253.37,238.1,276.27,pending,,,,
+2026-12-07,APH,dip,76.15,67.82,88.65,open,76.58000183105469,,,
+2026-12-07,AFL,reclaim,124.88,120.11,132.03,open,124.83999633789062,,,
+2026-12-07,FERG,dip,253.37,238.1,276.27,open,254.0800018310547,,,
+2026-12-08,MPC,dip,362.08,331.6,407.8,pending,,,,
+2026-12-08,NTRS,reclaim,169.27,160.92,181.8,pending,,,,
+2026-12-08,ILMN,reclaim,215.36,191.49,251.16,pending,,,,
