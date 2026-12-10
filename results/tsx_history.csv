@@ -1,1 +1,3 @@
 signal_date,ticker,setup,signal_close,stop,target,status,entry,exit,exit_date,ret
+2026-12-09,CVE.TO,reclaim,40.44,38.33,43.61,pending,,,,
+2026-12-09,CTC-A.TO,dip,221.5,212.76,234.61,pending,,,,

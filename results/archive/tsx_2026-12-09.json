@@ -2,13 +2,13 @@
   "market": "tsx",
   "market_label": "S&P/TSX 60",
   "currency": "C$",
-  "generated_utc": "2026-12-09 19:08",
+  "generated_utc": "2026-12-10 12:43",
   "data_date": "2026-12-09",
   "offline_test": false,
   "universe_size": 58,
-  "signals_today": 0,
+  "signals_today": 2,
   "market_regime": {
-    "spy_close": 52.97,
+    "spy_close": 53.24,
     "spy_above_200d": true,
     "note": "Risk-on: S&P/TSX 60 above its 200-day average."
   },
@@ -18,7 +18,64 @@
     "target_atr": 3.0,
     "max_hold_days": 15
   },
-  "picks": [],
+  "picks": [
+    {
+      "ticker": "CVE.TO",
+      "name": "Cenovus Energy Inc.",
+      "sector": "Energy",
+      "setup": "reclaim",
+      "setup_desc": "Pullback reclaim of 20-day EMA with MACD turning up",
+      "last_close": 40.44,
+      "stop": 38.33,
+      "target": 43.61,
+      "reward_risk": 1.5,
+      "risk_pct": 5.22,
+      "max_hold_days": 15,
+      "prob_profit": 0.468,
+      "expected_return_pct": 0.2,
+      "stock_history": {
+        "trades": 23,
+        "win_rate": 0.435,
+        "avg_return_pct": -0.01,
+        "profit_factor": 1.0
+      },
+      "indicators": {
+        "rsi2": 77.0,
+        "rsi14": 49.0,
+        "pct_above_200d": 2.2,
+        "atr": 1.06
+      },
+      "next_earnings": "2027-02-18"
+    },
+    {
+      "ticker": "CTC-A.TO",
+      "name": "Canadian Tire Corporation Limited",
+      "sector": "Consumer Cyclical",
+      "setup": "dip",
+      "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
+      "last_close": 221.5,
+      "stop": 212.76,
+      "target": 234.61,
+      "reward_risk": 1.5,
+      "risk_pct": 3.95,
+      "max_hold_days": 15,
+      "prob_profit": 0.419,
+      "expected_return_pct": 0.15,
+      "stock_history": {
+        "trades": 21,
+        "win_rate": 0.381,
+        "avg_return_pct": -0.11,
+        "profit_factor": 0.94
+      },
+      "indicators": {
+        "rsi2": 6.9,
+        "rsi14": 54.9,
+        "pct_above_200d": 15.2,
+        "atr": 4.37
+      },
+      "next_earnings": "2027-02-18"
+    }
+  ],
   "runners_up": [],
   "skipped_for_earnings": [],
   "setup_stats_all_stocks": {
@@ -33,9 +90,9 @@
       "avg_return_pct": 0.53
     },
     "breakout": {
-      "trades": 295,
-      "win_rate": 0.495,
-      "avg_return_pct": 0.27
+      "trades": 293,
+      "win_rate": 0.498,
+      "avg_return_pct": 0.33
     }
   },
   "track_record": {
