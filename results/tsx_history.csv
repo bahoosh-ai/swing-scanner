@@ -1,3 +1,6 @@
 signal_date,ticker,setup,signal_close,stop,target,status,entry,exit,exit_date,ret
-2026-12-09,CVE.TO,reclaim,40.44,38.33,43.61,pending,,,,
-2026-12-09,CTC-A.TO,dip,221.5,212.76,234.61,pending,,,,
+2026-12-09,CVE.TO,reclaim,40.44,38.33,43.61,open,40.25,,,
+2026-12-09,CTC-A.TO,dip,221.5,212.76,234.61,open,221.3800048828125,,,
+2026-12-10,CCL-B.TO,dip,103.02,98.68,109.53,pending,,,,
+2026-12-10,POW.TO,dip,92.69,88.5,98.97,pending,,,,
+2026-12-10,MRU.TO,dip,93.88,90.51,98.93,pending,,,,
