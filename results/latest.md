@@ -1,28 +1,28 @@
-# S&P 500 swing picks for 2026-12-10 close
+# S&P 500 swing picks for 2026-12-11 close
 
 **Market:** Caution: S&P 500 is below its 200-day average; long setups historically fail more often.
 
 ## 1. MO — Altria (Consumer Staples)
 - Setup: Oversold dip in uptrend (RSI-2 < 10, above 200-day)
-- Last close US$77.32 · Stop US$74.12 (-4.14%) · Target US$82.12 · R:R 1.5
+- Last close US$75.41 · Stop US$72.15 (-4.32%) · Target US$80.3 · R:R 1.5
 - Estimated probability of profit: **63%** (stock's own record 28 trades, 71% wins)
 - Expected return per trade: 1.3% · Max hold 15 days
 - Next earnings: 2027-01-28
 
-## 2. EXPD — Expeditors International (Industrials)
+## 2. ROP — Roper Technologies (Information Technology)
 - Setup: Oversold dip in uptrend (RSI-2 < 10, above 200-day)
-- Last close US$200.59 · Stop US$190.67 (-4.95%) · Target US$215.47 · R:R 1.5
-- Estimated probability of profit: **60%** (stock's own record 25 trades, 68% wins)
-- Expected return per trade: 1.36% · Max hold 15 days
-- Next earnings: 2027-02-16
-
-## 3. ROP — Roper Technologies (Information Technology)
-- Setup: Oversold dip in uptrend (RSI-2 < 10, above 200-day)
-- Last close US$472.56 · Stop US$447.56 (-5.29%) · Target US$510.05 · R:R 1.5
+- Last close US$467.47 · Stop US$443.21 (-5.19%) · Target US$503.86 · R:R 1.5
 - Estimated probability of profit: **59%** (stock's own record 16 trades, 69% wins)
-- Expected return per trade: 1.13% · Max hold 15 days
+- Expected return per trade: 1.12% · Max hold 15 days
 - Next earnings: 2027-01-26
 
-**Track record so far:** 2 closed picks, 0% profitable, avg -4.0% per trade.
+## 3. CME — CME Group (Financials)
+- Setup: Oversold dip in uptrend (RSI-2 < 10, above 200-day)
+- Last close US$314.63 · Stop US$303.2 (-3.63%) · Target US$331.77 · R:R 1.5
+- Estimated probability of profit: **58%** (stock's own record 25 trades, 64% wins)
+- Expected return per trade: 0.78% · Max hold 15 days
+- Next earnings: 2027-02-03
+
+**Track record so far:** 4 closed picks, 0% profitable, avg -3.66% per trade.
 
 _Historical hit rates of mechanical rules; not investment advice._

@@ -1,0 +1,269 @@
+{
+  "market": "us",
+  "market_label": "S&P 500",
+  "currency": "US$",
+  "generated_utc": "2026-12-14 12:53",
+  "data_date": "2026-12-11",
+  "offline_test": false,
+  "universe_size": 500,
+  "signals_today": 63,
+  "market_regime": {
+    "spy_close": 705.29,
+    "spy_above_200d": false,
+    "note": "Caution: S&P 500 is below its 200-day average; long setups historically fail more often."
+  },
+  "rules": {
+    "entry": "next session open (or a limit near last close)",
+    "stop_atr": 2.0,
+    "target_atr": 3.0,
+    "max_hold_days": 15
+  },
+  "picks": [
+    {
+      "ticker": "MO",
+      "name": "Altria",
+      "sector": "Consumer Staples",
+      "setup": "dip",
+      "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
+      "last_close": 75.41,
+      "stop": 72.15,
+      "target": 80.3,
+      "reward_risk": 1.5,
+      "risk_pct": 4.32,
+      "max_hold_days": 15,
+      "prob_profit": 0.632,
+      "expected_return_pct": 1.3,
+      "stock_history": {
+        "trades": 28,
+        "win_rate": 0.714,
+        "avg_return_pct": 1.73,
+        "profit_factor": 2.64
+      },
+      "indicators": {
+        "rsi2": 3.0,
+        "rsi14": 45.3,
+        "pct_above_200d": 8.6,
+        "atr": 1.63
+      },
+      "next_earnings": "2027-01-28"
+    },
+    {
+      "ticker": "ROP",
+      "name": "Roper Technologies",
+      "sector": "Information Technology",
+      "setup": "dip",
+      "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
+      "last_close": 467.47,
+      "stop": 443.21,
+      "target": 503.86,
+      "reward_risk": 1.5,
+      "risk_pct": 5.19,
+      "max_hold_days": 15,
+      "prob_profit": 0.586,
+      "expected_return_pct": 1.12,
+      "stock_history": {
+        "trades": 16,
+        "win_rate": 0.688,
+        "avg_return_pct": 1.71,
+        "profit_factor": 3.71
+      },
+      "indicators": {
+        "rsi2": 2.3,
+        "rsi14": 47.8,
+        "pct_above_200d": 22.8,
+        "atr": 12.13
+      },
+      "next_earnings": "2027-01-26"
+    },
+    {
+      "ticker": "CME",
+      "name": "CME Group",
+      "sector": "Financials",
+      "setup": "dip",
+      "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
+      "last_close": 314.63,
+      "stop": 303.2,
+      "target": 331.77,
+      "reward_risk": 1.5,
+      "risk_pct": 3.63,
+      "max_hold_days": 15,
+      "prob_profit": 0.579,
+      "expected_return_pct": 0.78,
+      "stock_history": {
+        "trades": 25,
+        "win_rate": 0.64,
+        "avg_return_pct": 0.95,
+        "profit_factor": 1.64
+      },
+      "indicators": {
+        "rsi2": 9.9,
+        "rsi14": 54.0,
+        "pct_above_200d": 12.4,
+        "atr": 5.71
+      },
+      "next_earnings": "2027-02-03"
+    }
+  ],
+  "runners_up": [
+    {
+      "ticker": "TRGP",
+      "name": "Targa Resources",
+      "sector": "Energy",
+      "setup": "dip",
+      "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
+      "last_close": 290.82,
+      "stop": 271.46,
+      "target": 319.86,
+      "reward_risk": 1.5,
+      "risk_pct": 6.66,
+      "max_hold_days": 15,
+      "prob_profit": 0.578,
+      "expected_return_pct": 1.26,
+      "stock_history": {
+        "trades": 32,
+        "win_rate": 0.625,
+        "avg_return_pct": 1.62,
+        "profit_factor": 1.76
+      },
+      "indicators": {
+        "rsi2": 5.0,
+        "rsi14": 46.5,
+        "pct_above_200d": 7.8,
+        "atr": 9.68
+      }
+    },
+    {
+      "ticker": "MPC",
+      "name": "Marathon Petroleum",
+      "sector": "Energy",
+      "setup": "dip",
+      "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
+      "last_close": 347.71,
+      "stop": 318.09,
+      "target": 392.15,
+      "reward_risk": 1.5,
+      "risk_pct": 8.52,
+      "max_hold_days": 15,
+      "prob_profit": 0.572,
+      "expected_return_pct": 1.91,
+      "stock_history": {
+        "trades": 36,
+        "win_rate": 0.611,
+        "avg_return_pct": 2.5,
+        "profit_factor": 2.11
+      },
+      "indicators": {
+        "rsi2": 6.2,
+        "rsi14": 34.1,
+        "pct_above_200d": 9.8,
+        "atr": 14.81
+      }
+    },
+    {
+      "ticker": "VRTX",
+      "name": "Vertex Pharmaceuticals",
+      "sector": "Health Care",
+      "setup": "dip",
+      "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
+      "last_close": 521.38,
+      "stop": 486.89,
+      "target": 573.11,
+      "reward_risk": 1.5,
+      "risk_pct": 6.61,
+      "max_hold_days": 15,
+      "prob_profit": 0.572,
+      "expected_return_pct": 1.3,
+      "stock_history": {
+        "trades": 29,
+        "win_rate": 0.621,
+        "avg_return_pct": 1.72,
+        "profit_factor": 2.2
+      },
+      "indicators": {
+        "rsi2": 6.7,
+        "rsi14": 44.5,
+        "pct_above_200d": 6.6,
+        "atr": 17.24
+      }
+    },
+    {
+      "ticker": "BMY",
+      "name": "Bristol Myers Squibb",
+      "sector": "Health Care",
+      "setup": "dip",
+      "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
+      "last_close": 59.9,
+      "stop": 56.44,
+      "target": 65.09,
+      "reward_risk": 1.5,
+      "risk_pct": 5.78,
+      "max_hold_days": 15,
+      "prob_profit": 0.564,
+      "expected_return_pct": 0.95,
+      "stock_history": {
+        "trades": 19,
+        "win_rate": 0.632,
+        "avg_return_pct": 1.31,
+        "profit_factor": 1.9
+      },
+      "indicators": {
+        "rsi2": 6.1,
+        "rsi14": 42.5,
+        "pct_above_200d": 0.3,
+        "atr": 1.73
+      }
+    },
+    {
+      "ticker": "DGX",
+      "name": "Quest Diagnostics",
+      "sector": "Health Care",
+      "setup": "dip",
+      "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
+      "last_close": 264.44,
+      "stop": 253.28,
+      "target": 281.18,
+      "reward_risk": 1.5,
+      "risk_pct": 4.22,
+      "max_hold_days": 15,
+      "prob_profit": 0.562,
+      "expected_return_pct": 1.07,
+      "stock_history": {
+        "trades": 28,
+        "win_rate": 0.607,
+        "avg_return_pct": 1.37,
+        "profit_factor": 1.95
+      },
+      "indicators": {
+        "rsi2": 8.5,
+        "rsi14": 54.6,
+        "pct_above_200d": 19.8,
+        "atr": 5.58
+      }
+    }
+  ],
+  "skipped_for_earnings": [],
+  "setup_stats_all_stocks": {
+    "dip": {
+      "trades": 10545,
+      "win_rate": 0.478,
+      "avg_return_pct": 0.5
+    },
+    "reclaim": {
+      "trades": 9360,
+      "win_rate": 0.46,
+      "avg_return_pct": 0.18
+    },
+    "breakout": {
+      "trades": 2092,
+      "win_rate": 0.48,
+      "avg_return_pct": 0.49
+    }
+  },
+  "track_record": {
+    "closed": 4,
+    "win_rate": 0.0,
+    "avg_return_pct": -3.66,
+    "open": 11
+  },
+  "disclaimer": "Historical hit rates of mechanical rules; not investment advice."
+}

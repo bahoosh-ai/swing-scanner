@@ -2,13 +2,13 @@
   "market": "us",
   "market_label": "S&P 500",
   "currency": "US$",
-  "generated_utc": "2026-12-11 12:36",
-  "data_date": "2026-12-10",
+  "generated_utc": "2026-12-14 12:53",
+  "data_date": "2026-12-11",
   "offline_test": false,
   "universe_size": 500,
-  "signals_today": 75,
+  "signals_today": 63,
   "market_regime": {
-    "spy_close": 703.5,
+    "spy_close": 705.29,
     "spy_above_200d": false,
     "note": "Caution: S&P 500 is below its 200-day average; long setups historically fail more often."
   },
@@ -25,11 +25,11 @@
       "sector": "Consumer Staples",
       "setup": "dip",
       "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
-      "last_close": 77.32,
-      "stop": 74.12,
-      "target": 82.12,
+      "last_close": 75.41,
+      "stop": 72.15,
+      "target": 80.3,
       "reward_risk": 1.5,
-      "risk_pct": 4.14,
+      "risk_pct": 4.32,
       "max_hold_days": 15,
       "prob_profit": 0.632,
       "expected_return_pct": 1.3,
@@ -40,40 +40,12 @@
         "profit_factor": 2.64
       },
       "indicators": {
-        "rsi2": 9.7,
-        "rsi14": 53.0,
-        "pct_above_200d": 11.4,
-        "atr": 1.6
+        "rsi2": 3.0,
+        "rsi14": 45.3,
+        "pct_above_200d": 8.6,
+        "atr": 1.63
       },
       "next_earnings": "2027-01-28"
-    },
-    {
-      "ticker": "EXPD",
-      "name": "Expeditors International",
-      "sector": "Industrials",
-      "setup": "dip",
-      "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
-      "last_close": 200.59,
-      "stop": 190.67,
-      "target": 215.47,
-      "reward_risk": 1.5,
-      "risk_pct": 4.95,
-      "max_hold_days": 15,
-      "prob_profit": 0.604,
-      "expected_return_pct": 1.36,
-      "stock_history": {
-        "trades": 25,
-        "win_rate": 0.68,
-        "avg_return_pct": 1.87,
-        "profit_factor": 2.64
-      },
-      "indicators": {
-        "rsi2": 4.0,
-        "rsi14": 52.6,
-        "pct_above_200d": 16.8,
-        "atr": 4.96
-      },
-      "next_earnings": "2027-02-16"
     },
     {
       "ticker": "ROP",
@@ -81,14 +53,14 @@
       "sector": "Information Technology",
       "setup": "dip",
       "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
-      "last_close": 472.56,
-      "stop": 447.56,
-      "target": 510.05,
+      "last_close": 467.47,
+      "stop": 443.21,
+      "target": 503.86,
       "reward_risk": 1.5,
-      "risk_pct": 5.29,
+      "risk_pct": 5.19,
       "max_hold_days": 15,
       "prob_profit": 0.586,
-      "expected_return_pct": 1.13,
+      "expected_return_pct": 1.12,
       "stock_history": {
         "trades": 16,
         "win_rate": 0.688,
@@ -96,67 +68,95 @@
         "profit_factor": 3.71
       },
       "indicators": {
-        "rsi2": 3.9,
-        "rsi14": 51.2,
-        "pct_above_200d": 24.3,
-        "atr": 12.5
+        "rsi2": 2.3,
+        "rsi14": 47.8,
+        "pct_above_200d": 22.8,
+        "atr": 12.13
       },
       "next_earnings": "2027-01-26"
+    },
+    {
+      "ticker": "CME",
+      "name": "CME Group",
+      "sector": "Financials",
+      "setup": "dip",
+      "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
+      "last_close": 314.63,
+      "stop": 303.2,
+      "target": 331.77,
+      "reward_risk": 1.5,
+      "risk_pct": 3.63,
+      "max_hold_days": 15,
+      "prob_profit": 0.579,
+      "expected_return_pct": 0.78,
+      "stock_history": {
+        "trades": 25,
+        "win_rate": 0.64,
+        "avg_return_pct": 0.95,
+        "profit_factor": 1.64
+      },
+      "indicators": {
+        "rsi2": 9.9,
+        "rsi14": 54.0,
+        "pct_above_200d": 12.4,
+        "atr": 5.71
+      },
+      "next_earnings": "2027-02-03"
     }
   ],
   "runners_up": [
     {
-      "ticker": "KMI",
-      "name": "Kinder Morgan",
+      "ticker": "TRGP",
+      "name": "Targa Resources",
       "sector": "Energy",
       "setup": "dip",
       "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
-      "last_close": 32.03,
-      "stop": 30.47,
-      "target": 34.36,
+      "last_close": 290.82,
+      "stop": 271.46,
+      "target": 319.86,
       "reward_risk": 1.5,
-      "risk_pct": 4.86,
+      "risk_pct": 6.66,
       "max_hold_days": 15,
-      "prob_profit": 0.582,
-      "expected_return_pct": 1.69,
+      "prob_profit": 0.578,
+      "expected_return_pct": 1.26,
       "stock_history": {
-        "trades": 30,
-        "win_rate": 0.633,
-        "avg_return_pct": 2.29,
-        "profit_factor": 3.18
+        "trades": 32,
+        "win_rate": 0.625,
+        "avg_return_pct": 1.62,
+        "profit_factor": 1.76
       },
       "indicators": {
-        "rsi2": 7.3,
-        "rsi14": 48.1,
-        "pct_above_200d": 0.8,
-        "atr": 0.78
+        "rsi2": 5.0,
+        "rsi14": 46.5,
+        "pct_above_200d": 7.8,
+        "atr": 9.68
       }
     },
     {
-      "ticker": "MMM",
-      "name": "3M",
-      "sector": "Industrials",
+      "ticker": "MPC",
+      "name": "Marathon Petroleum",
+      "sector": "Energy",
       "setup": "dip",
       "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
-      "last_close": 184.46,
-      "stop": 175.82,
-      "target": 197.42,
+      "last_close": 347.71,
+      "stop": 318.09,
+      "target": 392.15,
       "reward_risk": 1.5,
-      "risk_pct": 4.68,
+      "risk_pct": 8.52,
       "max_hold_days": 15,
-      "prob_profit": 0.576,
-      "expected_return_pct": 1.65,
+      "prob_profit": 0.572,
+      "expected_return_pct": 1.91,
       "stock_history": {
-        "trades": 20,
-        "win_rate": 0.65,
-        "avg_return_pct": 2.51,
-        "profit_factor": 2.79
+        "trades": 36,
+        "win_rate": 0.611,
+        "avg_return_pct": 2.5,
+        "profit_factor": 2.11
       },
       "indicators": {
-        "rsi2": 8.9,
-        "rsi14": 48.2,
-        "pct_above_200d": 13.2,
-        "atr": 4.32
+        "rsi2": 6.2,
+        "rsi14": 34.1,
+        "pct_above_200d": 9.8,
+        "atr": 14.81
       }
     },
     {
@@ -165,11 +165,11 @@
       "sector": "Health Care",
       "setup": "dip",
       "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
-      "last_close": 524.58,
-      "stop": 489.21,
-      "target": 577.64,
+      "last_close": 521.38,
+      "stop": 486.89,
+      "target": 573.11,
       "reward_risk": 1.5,
-      "risk_pct": 6.74,
+      "risk_pct": 6.61,
       "max_hold_days": 15,
       "prob_profit": 0.572,
       "expected_return_pct": 1.3,
@@ -180,90 +180,90 @@
         "profit_factor": 2.2
       },
       "indicators": {
-        "rsi2": 8.8,
-        "rsi14": 45.6,
-        "pct_above_200d": 7.3,
-        "atr": 17.69
+        "rsi2": 6.7,
+        "rsi14": 44.5,
+        "pct_above_200d": 6.6,
+        "atr": 17.24
       }
     },
     {
-      "ticker": "ILMN",
-      "name": "Illumina, Inc.",
+      "ticker": "BMY",
+      "name": "Bristol Myers Squibb",
       "sector": "Health Care",
       "setup": "dip",
       "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
-      "last_close": 201.6,
-      "stop": 178.55,
-      "target": 236.18,
+      "last_close": 59.9,
+      "stop": 56.44,
+      "target": 65.09,
       "reward_risk": 1.5,
-      "risk_pct": 11.44,
+      "risk_pct": 5.78,
       "max_hold_days": 15,
-      "prob_profit": 0.558,
-      "expected_return_pct": 2.2,
+      "prob_profit": 0.564,
+      "expected_return_pct": 0.95,
       "stock_history": {
-        "trades": 14,
-        "win_rate": 0.643,
-        "avg_return_pct": 4.01,
-        "profit_factor": 2.55
+        "trades": 19,
+        "win_rate": 0.632,
+        "avg_return_pct": 1.31,
+        "profit_factor": 1.9
       },
       "indicators": {
-        "rsi2": 8.7,
-        "rsi14": 40.9,
-        "pct_above_200d": 7.8,
-        "atr": 11.53
+        "rsi2": 6.1,
+        "rsi14": 42.5,
+        "pct_above_200d": 0.3,
+        "atr": 1.73
       }
     },
     {
-      "ticker": "PKG",
-      "name": "Packaging Corporation of America",
-      "sector": "Materials",
+      "ticker": "DGX",
+      "name": "Quest Diagnostics",
+      "sector": "Health Care",
       "setup": "dip",
       "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
-      "last_close": 238.67,
-      "stop": 226.76,
-      "target": 256.53,
+      "last_close": 264.44,
+      "stop": 253.28,
+      "target": 281.18,
       "reward_risk": 1.5,
-      "risk_pct": 4.99,
+      "risk_pct": 4.22,
       "max_hold_days": 15,
-      "prob_profit": 0.552,
-      "expected_return_pct": 0.91,
+      "prob_profit": 0.562,
+      "expected_return_pct": 1.07,
       "stock_history": {
-        "trades": 27,
-        "win_rate": 0.593,
-        "avg_return_pct": 1.13,
-        "profit_factor": 1.63
+        "trades": 28,
+        "win_rate": 0.607,
+        "avg_return_pct": 1.37,
+        "profit_factor": 1.95
       },
       "indicators": {
-        "rsi2": 4.9,
-        "rsi14": 41.6,
-        "pct_above_200d": 3.7,
-        "atr": 5.95
+        "rsi2": 8.5,
+        "rsi14": 54.6,
+        "pct_above_200d": 19.8,
+        "atr": 5.58
       }
     }
   ],
   "skipped_for_earnings": [],
   "setup_stats_all_stocks": {
     "dip": {
-      "trades": 10528,
+      "trades": 10545,
       "win_rate": 0.478,
       "avg_return_pct": 0.5
     },
     "reclaim": {
-      "trades": 9356,
-      "win_rate": 0.461,
-      "avg_return_pct": 0.19
+      "trades": 9360,
+      "win_rate": 0.46,
+      "avg_return_pct": 0.18
     },
     "breakout": {
-      "trades": 2093,
-      "win_rate": 0.482,
-      "avg_return_pct": 0.52
+      "trades": 2092,
+      "win_rate": 0.48,
+      "avg_return_pct": 0.49
     }
   },
   "track_record": {
-    "closed": 2,
+    "closed": 4,
     "win_rate": 0.0,
-    "avg_return_pct": -4.0,
-    "open": 10
+    "avg_return_pct": -3.66,
+    "open": 11
   },
   "disclaimer": "Historical hit rates of mechanical rules; not investment advice."
 }
