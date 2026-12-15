@@ -2,13 +2,13 @@
   "market": "tsx",
   "market_label": "S&P/TSX 60",
   "currency": "C$",
-  "generated_utc": "2026-12-14 12:53",
-  "data_date": "2026-12-11",
+  "generated_utc": "2026-12-15 12:41",
+  "data_date": "2026-12-14",
   "offline_test": false,
   "universe_size": 58,
-  "signals_today": 8,
+  "signals_today": 6,
   "market_regime": {
-    "spy_close": 51.88,
+    "spy_close": 51.42,
     "spy_above_200d": true,
     "note": "Risk-on: S&P/TSX 60 above its 200-day average."
   },
@@ -20,60 +20,32 @@
   },
   "picks": [
     {
-      "ticker": "WCN.TO",
-      "name": "Waste Connections Inc.",
+      "ticker": "CNR.TO",
+      "name": "Canadian National Railway Company",
       "sector": "Industrials",
       "setup": "dip",
       "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
-      "last_close": 252.89,
-      "stop": 241.51,
-      "target": 269.97,
+      "last_close": 173.7,
+      "stop": 167.42,
+      "target": 183.12,
       "reward_risk": 1.5,
-      "risk_pct": 4.5,
+      "risk_pct": 3.62,
       "max_hold_days": 15,
-      "prob_profit": 0.514,
-      "expected_return_pct": 0.64,
+      "prob_profit": 0.516,
+      "expected_return_pct": 0.88,
       "stock_history": {
-        "trades": 26,
-        "win_rate": 0.538,
-        "avg_return_pct": 0.71,
-        "profit_factor": 1.53
+        "trades": 22,
+        "win_rate": 0.545,
+        "avg_return_pct": 1.14,
+        "profit_factor": 2.1
       },
       "indicators": {
-        "rsi2": 5.6,
-        "rsi14": 42.4,
-        "pct_above_200d": 9.3,
-        "atr": 5.69
+        "rsi2": 7.7,
+        "rsi14": 40.1,
+        "pct_above_200d": 5.6,
+        "atr": 3.14
       },
-      "next_earnings": "2027-02-10"
-    },
-    {
-      "ticker": "TRP.TO",
-      "name": "TC Energy Corporation",
-      "sector": "Energy",
-      "setup": "dip",
-      "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
-      "last_close": 92.17,
-      "stop": 88.67,
-      "target": 97.43,
-      "reward_risk": 1.5,
-      "risk_pct": 3.8,
-      "max_hold_days": 15,
-      "prob_profit": 0.502,
-      "expected_return_pct": 0.61,
-      "stock_history": {
-        "trades": 23,
-        "win_rate": 0.522,
-        "avg_return_pct": 0.67,
-        "profit_factor": 1.39
-      },
-      "indicators": {
-        "rsi2": 4.3,
-        "rsi14": 50.9,
-        "pct_above_200d": 3.6,
-        "atr": 1.75
-      },
-      "next_earnings": "2027-02-12"
+      "next_earnings": "2027-01-29"
     },
     {
       "ticker": "POW.TO",
@@ -81,11 +53,11 @@
       "sector": "Financial Services",
       "setup": "dip",
       "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
-      "last_close": 91.72,
-      "stop": 87.47,
-      "target": 98.09,
+      "last_close": 91.56,
+      "stop": 87.46,
+      "target": 97.71,
       "reward_risk": 1.5,
-      "risk_pct": 4.63,
+      "risk_pct": 4.48,
       "max_hold_days": 15,
       "prob_profit": 0.502,
       "expected_return_pct": 0.5,
@@ -96,41 +68,70 @@
         "profit_factor": 1.37
       },
       "indicators": {
-        "rsi2": 4.1,
-        "rsi14": 40.9,
-        "pct_above_200d": 8.0,
-        "atr": 2.12
+        "rsi2": 3.7,
+        "rsi14": 40.5,
+        "pct_above_200d": 7.7,
+        "atr": 2.05
       },
       "next_earnings": "2027-03-18"
+    },
+    {
+      "ticker": "L.TO",
+      "name": "Loblaw Companies Limited",
+      "sector": "Consumer Staples",
+      "setup": "reclaim",
+      "setup_desc": "Pullback reclaim of 20-day EMA with MACD turning up",
+      "last_close": 71.0,
+      "stop": 68.24,
+      "target": 75.14,
+      "reward_risk": 1.5,
+      "risk_pct": 3.89,
+      "max_hold_days": 15,
+      "prob_profit": 0.495,
+      "expected_return_pct": 0.81,
+      "stock_history": {
+        "trades": 35,
+        "win_rate": 0.486,
+        "avg_return_pct": 0.93,
+        "profit_factor": 1.64
+      },
+      "indicators": {
+        "rsi2": 77.9,
+        "rsi14": 53.9,
+        "pct_above_200d": 10.4,
+        "atr": 1.38
+      },
+      "next_earnings": "2027-03-03"
     }
   ],
   "runners_up": [
     {
-      "ticker": "PPL.TO",
-      "name": "Pembina Pipeline Corporation",
-      "sector": "Energy",
+      "ticker": "WCN.TO",
+      "name": "Waste Connections Inc.",
+      "sector": "Industrials",
       "setup": "dip",
       "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
-      "last_close": 71.53,
-      "stop": 68.78,
-      "target": 75.66,
+      "last_close": 247.67,
+      "stop": 236.12,
+      "target": 264.99,
       "reward_risk": 1.5,
-      "risk_pct": 3.85,
+      "risk_pct": 4.66,
       "max_hold_days": 15,
-      "prob_profit": 0.49,
-      "expected_return_pct": 0.63,
+      "prob_profit": 0.514,
+      "expected_return_pct": 0.64,
       "stock_history": {
-        "trades": 28,
-        "win_rate": 0.5,
-        "avg_return_pct": 0.69,
-        "profit_factor": 1.44
+        "trades": 26,
+        "win_rate": 0.538,
+        "avg_return_pct": 0.71,
+        "profit_factor": 1.53
       },
       "indicators": {
-        "rsi2": 6.7,
-        "rsi14": 49.7,
-        "pct_above_200d": 8.9,
-        "atr": 1.38
-      }
+        "rsi2": 1.5,
+        "rsi14": 36.8,
+        "pct_above_200d": 7.0,
+        "atr": 5.77
+      },
+      "next_earnings": "2027-02-10"
     },
     {
       "ticker": "MFC.TO",
@@ -138,13 +139,13 @@
       "sector": "Financial Services",
       "setup": "dip",
       "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
-      "last_close": 56.8,
-      "stop": 54.44,
-      "target": 60.34,
+      "last_close": 56.49,
+      "stop": 54.15,
+      "target": 60.0,
       "reward_risk": 1.5,
-      "risk_pct": 4.15,
+      "risk_pct": 4.14,
       "max_hold_days": 15,
-      "prob_profit": 0.468,
+      "prob_profit": 0.469,
       "expected_return_pct": 0.54,
       "stock_history": {
         "trades": 30,
@@ -153,10 +154,10 @@
         "profit_factor": 1.35
       },
       "indicators": {
-        "rsi2": 3.8,
-        "rsi14": 29.8,
-        "pct_above_200d": 1.1,
-        "atr": 1.18
+        "rsi2": 3.1,
+        "rsi14": 28.8,
+        "pct_above_200d": 0.4,
+        "atr": 1.17
       }
     },
     {
@@ -165,11 +166,11 @@
       "sector": "Industrials",
       "setup": "dip",
       "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
-      "last_close": 151.19,
-      "stop": 140.44,
-      "target": 167.31,
+      "last_close": 150.48,
+      "stop": 139.9,
+      "target": 166.35,
       "reward_risk": 1.5,
-      "risk_pct": 7.11,
+      "risk_pct": 7.03,
       "max_hold_days": 15,
       "prob_profit": 0.465,
       "expected_return_pct": 0.48,
@@ -180,90 +181,36 @@
         "profit_factor": 1.35
       },
       "indicators": {
-        "rsi2": 9.1,
-        "rsi14": 45.9,
-        "pct_above_200d": 12.6,
-        "atr": 5.37
-      }
-    },
-    {
-      "ticker": "SU.TO",
-      "name": "Suncor Energy Inc.",
-      "sector": "Energy",
-      "setup": "dip",
-      "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
-      "last_close": 92.33,
-      "stop": 87.25,
-      "target": 99.95,
-      "reward_risk": 1.5,
-      "risk_pct": 5.5,
-      "max_hold_days": 15,
-      "prob_profit": 0.439,
-      "expected_return_pct": 0.02,
-      "stock_history": {
-        "trades": 33,
-        "win_rate": 0.424,
-        "avg_return_pct": -0.2,
-        "profit_factor": 0.93
-      },
-      "indicators": {
-        "rsi2": 7.6,
-        "rsi14": 39.6,
-        "pct_above_200d": 2.3,
-        "atr": 2.54
-      }
-    },
-    {
-      "ticker": "CTC-A.TO",
-      "name": "Canadian Tire Corporation Limited",
-      "sector": "Consumer Cyclical",
-      "setup": "dip",
-      "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
-      "last_close": 217.92,
-      "stop": 208.97,
-      "target": 231.34,
-      "reward_risk": 1.5,
-      "risk_pct": 4.11,
-      "max_hold_days": 15,
-      "prob_profit": 0.419,
-      "expected_return_pct": 0.14,
-      "stock_history": {
-        "trades": 21,
-        "win_rate": 0.381,
-        "avg_return_pct": -0.11,
-        "profit_factor": 0.94
-      },
-      "indicators": {
-        "rsi2": 1.8,
-        "rsi14": 48.2,
-        "pct_above_200d": 13.2,
-        "atr": 4.47
+        "rsi2": 7.4,
+        "rsi14": 45.1,
+        "pct_above_200d": 12.0,
+        "atr": 5.29
       }
     }
   ],
   "skipped_for_earnings": [],
   "setup_stats_all_stocks": {
     "dip": {
-      "trades": 1408,
+      "trades": 1410,
       "win_rate": 0.472,
-      "avg_return_pct": 0.5
+      "avg_return_pct": 0.51
     },
     "reclaim": {
-      "trades": 1303,
+      "trades": 1302,
       "win_rate": 0.518,
-      "avg_return_pct": 0.53
+      "avg_return_pct": 0.52
     },
     "breakout": {
-      "trades": 294,
+      "trades": 292,
       "win_rate": 0.497,
-      "avg_return_pct": 0.29
+      "avg_return_pct": 0.31
     }
   },
   "track_record": {
     "closed": 1,
     "win_rate": 0.0,
     "avg_return_pct": -5.34,
-    "open": 7
+    "open": 10
   },
   "disclaimer": "Historical hit rates of mechanical rules; not investment advice."
 }
