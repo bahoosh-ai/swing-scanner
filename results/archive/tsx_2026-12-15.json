@@ -1,0 +1,48 @@
+{
+  "market": "tsx",
+  "market_label": "S&P/TSX 60",
+  "currency": "C$",
+  "generated_utc": "2026-12-16 11:54",
+  "data_date": "2026-12-15",
+  "offline_test": false,
+  "universe_size": 58,
+  "signals_today": 0,
+  "market_regime": {
+    "spy_close": 51.42,
+    "spy_above_200d": true,
+    "note": "Risk-on: S&P/TSX 60 above its 200-day average."
+  },
+  "rules": {
+    "entry": "next session open (or a limit near last close)",
+    "stop_atr": 2.0,
+    "target_atr": 3.0,
+    "max_hold_days": 15
+  },
+  "picks": [],
+  "runners_up": [],
+  "skipped_for_earnings": [],
+  "setup_stats_all_stocks": {
+    "dip": {
+      "trades": 1406,
+      "win_rate": 0.471,
+      "avg_return_pct": 0.49
+    },
+    "reclaim": {
+      "trades": 1302,
+      "win_rate": 0.518,
+      "avg_return_pct": 0.52
+    },
+    "breakout": {
+      "trades": 293,
+      "win_rate": 0.498,
+      "avg_return_pct": 0.32
+    }
+  },
+  "track_record": {
+    "closed": 1,
+    "win_rate": 0.0,
+    "avg_return_pct": -5.34,
+    "open": 10
+  },
+  "disclaimer": "Historical hit rates of mechanical rules; not investment advice."
+}

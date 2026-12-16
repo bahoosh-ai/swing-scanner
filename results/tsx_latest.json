@@ -2,11 +2,11 @@
   "market": "tsx",
   "market_label": "S&P/TSX 60",
   "currency": "C$",
-  "generated_utc": "2026-12-15 12:41",
-  "data_date": "2026-12-14",
+  "generated_utc": "2026-12-16 11:54",
+  "data_date": "2026-12-15",
   "offline_test": false,
   "universe_size": 58,
-  "signals_today": 6,
+  "signals_today": 0,
   "market_regime": {
     "spy_close": 51.42,
     "spy_above_200d": true,
@@ -18,182 +18,14 @@
     "target_atr": 3.0,
     "max_hold_days": 15
   },
-  "picks": [
-    {
-      "ticker": "CNR.TO",
-      "name": "Canadian National Railway Company",
-      "sector": "Industrials",
-      "setup": "dip",
-      "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
-      "last_close": 173.7,
-      "stop": 167.42,
-      "target": 183.12,
-      "reward_risk": 1.5,
-      "risk_pct": 3.62,
-      "max_hold_days": 15,
-      "prob_profit": 0.516,
-      "expected_return_pct": 0.88,
-      "stock_history": {
-        "trades": 22,
-        "win_rate": 0.545,
-        "avg_return_pct": 1.14,
-        "profit_factor": 2.1
-      },
-      "indicators": {
-        "rsi2": 7.7,
-        "rsi14": 40.1,
-        "pct_above_200d": 5.6,
-        "atr": 3.14
-      },
-      "next_earnings": "2027-01-29"
-    },
-    {
-      "ticker": "POW.TO",
-      "name": "Power Corporation of Canada",
-      "sector": "Financial Services",
-      "setup": "dip",
-      "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
-      "last_close": 91.56,
-      "stop": 87.46,
-      "target": 97.71,
-      "reward_risk": 1.5,
-      "risk_pct": 4.48,
-      "max_hold_days": 15,
-      "prob_profit": 0.502,
-      "expected_return_pct": 0.5,
-      "stock_history": {
-        "trades": 31,
-        "win_rate": 0.516,
-        "avg_return_pct": 0.5,
-        "profit_factor": 1.37
-      },
-      "indicators": {
-        "rsi2": 3.7,
-        "rsi14": 40.5,
-        "pct_above_200d": 7.7,
-        "atr": 2.05
-      },
-      "next_earnings": "2027-03-18"
-    },
-    {
-      "ticker": "L.TO",
-      "name": "Loblaw Companies Limited",
-      "sector": "Consumer Staples",
-      "setup": "reclaim",
-      "setup_desc": "Pullback reclaim of 20-day EMA with MACD turning up",
-      "last_close": 71.0,
-      "stop": 68.24,
-      "target": 75.14,
-      "reward_risk": 1.5,
-      "risk_pct": 3.89,
-      "max_hold_days": 15,
-      "prob_profit": 0.495,
-      "expected_return_pct": 0.81,
-      "stock_history": {
-        "trades": 35,
-        "win_rate": 0.486,
-        "avg_return_pct": 0.93,
-        "profit_factor": 1.64
-      },
-      "indicators": {
-        "rsi2": 77.9,
-        "rsi14": 53.9,
-        "pct_above_200d": 10.4,
-        "atr": 1.38
-      },
-      "next_earnings": "2027-03-03"
-    }
-  ],
-  "runners_up": [
-    {
-      "ticker": "WCN.TO",
-      "name": "Waste Connections Inc.",
-      "sector": "Industrials",
-      "setup": "dip",
-      "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
-      "last_close": 247.67,
-      "stop": 236.12,
-      "target": 264.99,
-      "reward_risk": 1.5,
-      "risk_pct": 4.66,
-      "max_hold_days": 15,
-      "prob_profit": 0.514,
-      "expected_return_pct": 0.64,
-      "stock_history": {
-        "trades": 26,
-        "win_rate": 0.538,
-        "avg_return_pct": 0.71,
-        "profit_factor": 1.53
-      },
-      "indicators": {
-        "rsi2": 1.5,
-        "rsi14": 36.8,
-        "pct_above_200d": 7.0,
-        "atr": 5.77
-      },
-      "next_earnings": "2027-02-10"
-    },
-    {
-      "ticker": "MFC.TO",
-      "name": "Manulife Financial Corporation",
-      "sector": "Financial Services",
-      "setup": "dip",
-      "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
-      "last_close": 56.49,
-      "stop": 54.15,
-      "target": 60.0,
-      "reward_risk": 1.5,
-      "risk_pct": 4.14,
-      "max_hold_days": 15,
-      "prob_profit": 0.469,
-      "expected_return_pct": 0.54,
-      "stock_history": {
-        "trades": 30,
-        "win_rate": 0.467,
-        "avg_return_pct": 0.55,
-        "profit_factor": 1.35
-      },
-      "indicators": {
-        "rsi2": 3.1,
-        "rsi14": 28.8,
-        "pct_above_200d": 0.4,
-        "atr": 1.17
-      }
-    },
-    {
-      "ticker": "TRI.TO",
-      "name": "Thomson Reuters Corporation",
-      "sector": "Industrials",
-      "setup": "dip",
-      "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
-      "last_close": 150.48,
-      "stop": 139.9,
-      "target": 166.35,
-      "reward_risk": 1.5,
-      "risk_pct": 7.03,
-      "max_hold_days": 15,
-      "prob_profit": 0.465,
-      "expected_return_pct": 0.48,
-      "stock_history": {
-        "trades": 26,
-        "win_rate": 0.462,
-        "avg_return_pct": 0.46,
-        "profit_factor": 1.35
-      },
-      "indicators": {
-        "rsi2": 7.4,
-        "rsi14": 45.1,
-        "pct_above_200d": 12.0,
-        "atr": 5.29
-      }
-    }
-  ],
+  "picks": [],
+  "runners_up": [],
   "skipped_for_earnings": [],
   "setup_stats_all_stocks": {
     "dip": {
-      "trades": 1410,
-      "win_rate": 0.472,
-      "avg_return_pct": 0.51
+      "trades": 1406,
+      "win_rate": 0.471,
+      "avg_return_pct": 0.49
     },
     "reclaim": {
       "trades": 1302,
@@ -201,9 +33,9 @@
       "avg_return_pct": 0.52
     },
     "breakout": {
-      "trades": 292,
-      "win_rate": 0.497,
-      "avg_return_pct": 0.31
+      "trades": 293,
+      "win_rate": 0.498,
+      "avg_return_pct": 0.32
     }
   },
   "track_record": {
