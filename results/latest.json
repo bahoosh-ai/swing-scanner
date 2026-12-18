@@ -2,13 +2,13 @@
   "market": "us",
   "market_label": "S&P 500",
   "currency": "US$",
-  "generated_utc": "2026-12-17 11:48",
-  "data_date": "2026-12-16",
+  "generated_utc": "2026-12-18 11:49",
+  "data_date": "2026-12-17",
   "offline_test": false,
   "universe_size": 500,
-  "signals_today": 41,
+  "signals_today": 25,
   "market_regime": {
-    "spy_close": 696.15,
+    "spy_close": 719.14,
     "spy_above_200d": false,
     "note": "Caution: S&P 500 is below its 200-day average; long setups historically fail more often."
   },
@@ -25,11 +25,11 @@
       "sector": "Industrials",
       "setup": "dip",
       "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
-      "last_close": 358.98,
-      "stop": 344.18,
-      "target": 381.18,
+      "last_close": 359.28,
+      "stop": 344.77,
+      "target": 381.04,
       "reward_risk": 1.5,
-      "risk_pct": 4.12,
+      "risk_pct": 4.04,
       "max_hold_days": 15,
       "prob_profit": 0.617,
       "expected_return_pct": 1.07,
@@ -40,10 +40,10 @@
         "profit_factor": 2.26
       },
       "indicators": {
-        "rsi2": 3.2,
-        "rsi14": 44.4,
-        "pct_above_200d": 1.4,
-        "atr": 7.4
+        "rsi2": 8.5,
+        "rsi14": 44.7,
+        "pct_above_200d": 1.5,
+        "atr": 7.25
       },
       "next_earnings": "2027-01-27"
     },
@@ -53,11 +53,11 @@
       "sector": "Information Technology",
       "setup": "dip",
       "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
-      "last_close": 445.35,
-      "stop": 421.06,
-      "target": 481.79,
+      "last_close": 445.42,
+      "stop": 421.07,
+      "target": 481.94,
       "reward_risk": 1.5,
-      "risk_pct": 5.45,
+      "risk_pct": 5.47,
       "max_hold_days": 15,
       "prob_profit": 0.599,
       "expected_return_pct": 1.3,
@@ -68,10 +68,10 @@
         "profit_factor": 4.37
       },
       "indicators": {
-        "rsi2": 0.3,
+        "rsi2": 1.6,
         "rsi14": 36.2,
-        "pct_above_200d": 16.5,
-        "atr": 12.15
+        "pct_above_200d": 16.4,
+        "atr": 12.17
       },
       "next_earnings": "2027-01-26"
     },
@@ -81,11 +81,11 @@
       "sector": "Health Care",
       "setup": "dip",
       "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
-      "last_close": 1036.58,
-      "stop": 992.58,
-      "target": 1102.57,
+      "last_close": 1030.89,
+      "stop": 986.69,
+      "target": 1097.19,
       "reward_risk": 1.5,
-      "risk_pct": 4.24,
+      "risk_pct": 4.29,
       "max_hold_days": 15,
       "prob_profit": 0.595,
       "expected_return_pct": 1.04,
@@ -96,10 +96,10 @@
         "profit_factor": 1.89
       },
       "indicators": {
-        "rsi2": 3.8,
-        "rsi14": 43.6,
-        "pct_above_200d": 16.8,
-        "atr": 22.0
+        "rsi2": 2.4,
+        "rsi14": 42.0,
+        "pct_above_200d": 16.1,
+        "atr": 22.1
       },
       "next_earnings": "2027-02-03"
     }
@@ -111,11 +111,11 @@
       "sector": "Financials",
       "setup": "dip",
       "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
-      "last_close": 307.04,
-      "stop": 295.88,
-      "target": 323.78,
+      "last_close": 306.66,
+      "stop": 295.62,
+      "target": 323.22,
       "reward_risk": 1.5,
-      "risk_pct": 3.64,
+      "risk_pct": 3.6,
       "max_hold_days": 15,
       "prob_profit": 0.589,
       "expected_return_pct": 0.8,
@@ -126,10 +126,37 @@
         "profit_factor": 1.68
       },
       "indicators": {
-        "rsi2": 2.3,
-        "rsi14": 44.4,
-        "pct_above_200d": 9.7,
-        "atr": 5.58
+        "rsi2": 2.1,
+        "rsi14": 44.0,
+        "pct_above_200d": 9.6,
+        "atr": 5.52
+      }
+    },
+    {
+      "ticker": "CSCO",
+      "name": "Cisco",
+      "sector": "Information Technology",
+      "setup": "breakout",
+      "setup_desc": "55-day high breakout on 1.5x volume",
+      "last_close": 125.22,
+      "stop": 115.55,
+      "target": 139.73,
+      "reward_risk": 1.5,
+      "risk_pct": 7.73,
+      "max_hold_days": 15,
+      "prob_profit": 0.555,
+      "expected_return_pct": 0.83,
+      "stock_history": {
+        "trades": 7,
+        "win_rate": 0.714,
+        "avg_return_pct": 1.57,
+        "profit_factor": 2.76
+      },
+      "indicators": {
+        "rsi2": 95.7,
+        "rsi14": 72.1,
+        "pct_above_200d": 19.5,
+        "atr": 4.84
       }
     },
     {
@@ -138,11 +165,11 @@
       "sector": "Materials",
       "setup": "dip",
       "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
-      "last_close": 232.37,
-      "stop": 220.56,
-      "target": 250.09,
+      "last_close": 230.88,
+      "stop": 219.44,
+      "target": 248.03,
       "reward_risk": 1.5,
-      "risk_pct": 5.08,
+      "risk_pct": 4.95,
       "max_hold_days": 15,
       "prob_profit": 0.551,
       "expected_return_pct": 0.9,
@@ -153,117 +180,90 @@
         "profit_factor": 1.63
       },
       "indicators": {
-        "rsi2": 6.1,
-        "rsi14": 36.2,
-        "pct_above_200d": 0.8,
-        "atr": 5.91
+        "rsi2": 3.9,
+        "rsi14": 34.8,
+        "pct_above_200d": 0.2,
+        "atr": 5.72
       }
     },
     {
-      "ticker": "WRB",
-      "name": "W. R. Berkley Corporation",
-      "sector": "Financials",
-      "setup": "dip",
-      "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
-      "last_close": 71.65,
-      "stop": 68.63,
-      "target": 76.18,
+      "ticker": "CTAS",
+      "name": "Cintas",
+      "sector": "Industrials",
+      "setup": "reclaim",
+      "setup_desc": "Pullback reclaim of 20-day EMA with MACD turning up",
+      "last_close": 225.39,
+      "stop": 215.01,
+      "target": 240.96,
       "reward_risk": 1.5,
-      "risk_pct": 4.22,
+      "risk_pct": 4.6,
       "max_hold_days": 15,
-      "prob_profit": 0.543,
-      "expected_return_pct": 0.55,
+      "prob_profit": 0.547,
+      "expected_return_pct": 0.94,
       "stock_history": {
-        "trades": 24,
-        "win_rate": 0.583,
-        "avg_return_pct": 0.59,
-        "profit_factor": 1.35
+        "trades": 25,
+        "win_rate": 0.6,
+        "avg_return_pct": 1.41,
+        "profit_factor": 2.2
       },
       "indicators": {
-        "rsi2": 9.4,
-        "rsi14": 34.5,
-        "pct_above_200d": 3.9,
-        "atr": 1.51
+        "rsi2": 85.5,
+        "rsi14": 55.5,
+        "pct_above_200d": 16.1,
+        "atr": 5.19
       }
     },
     {
-      "ticker": "MAR",
-      "name": "Marriott International",
-      "sector": "Consumer Discretionary",
+      "ticker": "VRSK",
+      "name": "Verisk Analytics",
+      "sector": "Industrials",
       "setup": "dip",
       "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
-      "last_close": 395.77,
-      "stop": 377.29,
-      "target": 423.49,
+      "last_close": 204.88,
+      "stop": 192.29,
+      "target": 223.77,
       "reward_risk": 1.5,
-      "risk_pct": 4.67,
+      "risk_pct": 6.15,
       "max_hold_days": 15,
-      "prob_profit": 0.533,
-      "expected_return_pct": 0.97,
+      "prob_profit": 0.536,
+      "expected_return_pct": 0.77,
       "stock_history": {
-        "trades": 36,
-        "win_rate": 0.556,
-        "avg_return_pct": 1.17,
-        "profit_factor": 1.62
+        "trades": 17,
+        "win_rate": 0.588,
+        "avg_return_pct": 1.02,
+        "profit_factor": 1.73
       },
       "indicators": {
-        "rsi2": 1.1,
-        "rsi14": 35.3,
-        "pct_above_200d": 7.4,
-        "atr": 9.24
-      }
-    },
-    {
-      "ticker": "GEN",
-      "name": "Gen Digital",
-      "sector": "Information Technology",
-      "setup": "dip",
-      "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
-      "last_close": 30.37,
-      "stop": 28.24,
-      "target": 33.57,
-      "reward_risk": 1.5,
-      "risk_pct": 7.02,
-      "max_hold_days": 15,
-      "prob_profit": 0.532,
-      "expected_return_pct": 1.0,
-      "stock_history": {
-        "trades": 21,
-        "win_rate": 0.571,
-        "avg_return_pct": 1.36,
-        "profit_factor": 1.84
-      },
-      "indicators": {
-        "rsi2": 3.6,
-        "rsi14": 49.9,
-        "pct_above_200d": 20.3,
-        "atr": 1.07
+        "rsi2": 7.4,
+        "rsi14": 51.6,
+        "pct_above_200d": 10.0,
+        "atr": 6.3
       }
     }
   ],
   "skipped_for_earnings": [],
   "setup_stats_all_stocks": {
     "dip": {
-      "trades": 10522,
+      "trades": 10515,
       "win_rate": 0.477,
       "avg_return_pct": 0.49
     },
     "reclaim": {
-      "trades": 9361,
-      "win_rate": 0.459,
-      "avg_return_pct": 0.17
+      "trades": 9371,
+      "win_rate": 0.458,
+      "avg_return_pct": 0.16
     },
     "breakout": {
-      "trades": 2078,
+      "trades": 2072,
       "win_rate": 0.48,
       "avg_return_pct": 0.49
     }
   },
   "track_record": {
-    "closed": 10,
+    "closed": 11,
     "win_rate": 0.0,
-    "avg_return_pct": -5.0,
-    "open": 11
+    "avg_return_pct": -5.09,
+    "open": 13
   },
   "disclaimer": "Historical hit rates of mechanical rules; not investment advice."
 }

@@ -1,0 +1,270 @@
+{
+  "market": "tsx",
+  "market_label": "S&P/TSX 60",
+  "currency": "C$",
+  "generated_utc": "2026-12-18 11:49",
+  "data_date": "2026-12-17",
+  "offline_test": false,
+  "universe_size": 58,
+  "signals_today": 13,
+  "market_regime": {
+    "spy_close": 51.62,
+    "spy_above_200d": true,
+    "note": "Risk-on: S&P/TSX 60 above its 200-day average."
+  },
+  "rules": {
+    "entry": "next session open (or a limit near last close)",
+    "stop_atr": 2.0,
+    "target_atr": 3.0,
+    "max_hold_days": 15
+  },
+  "picks": [
+    {
+      "ticker": "POW.TO",
+      "name": "Power Corporation of Canada",
+      "sector": "Financial Services",
+      "setup": "reclaim",
+      "setup_desc": "Pullback reclaim of 20-day EMA with MACD turning up",
+      "last_close": 94.69,
+      "stop": 90.56,
+      "target": 100.88,
+      "reward_risk": 1.5,
+      "risk_pct": 4.36,
+      "max_hold_days": 15,
+      "prob_profit": 0.579,
+      "expected_return_pct": 0.61,
+      "stock_history": {
+        "trades": 26,
+        "win_rate": 0.615,
+        "avg_return_pct": 0.66,
+        "profit_factor": 1.51
+      },
+      "indicators": {
+        "rsi2": 90.1,
+        "rsi14": 52.4,
+        "pct_above_200d": 10.8,
+        "atr": 2.06
+      },
+      "next_earnings": "2027-03-18"
+    },
+    {
+      "ticker": "CCL-B.TO",
+      "name": "CCL Industries Inc.",
+      "sector": "Consumer Cyclical",
+      "setup": "dip",
+      "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
+      "last_close": 101.99,
+      "stop": 97.65,
+      "target": 108.5,
+      "reward_risk": 1.5,
+      "risk_pct": 4.25,
+      "max_hold_days": 15,
+      "prob_profit": 0.544,
+      "expected_return_pct": 1.0,
+      "stock_history": {
+        "trades": 20,
+        "win_rate": 0.6,
+        "avg_return_pct": 1.39,
+        "profit_factor": 2.2
+      },
+      "indicators": {
+        "rsi2": 8.7,
+        "rsi14": 47.1,
+        "pct_above_200d": 11.3,
+        "atr": 2.17
+      },
+      "next_earnings": "2027-02-24"
+    },
+    {
+      "ticker": "L.TO",
+      "name": "Loblaw Companies Limited",
+      "sector": "Consumer Staples",
+      "setup": "dip",
+      "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
+      "last_close": 68.32,
+      "stop": 65.65,
+      "target": 72.33,
+      "reward_risk": 1.5,
+      "risk_pct": 3.91,
+      "max_hold_days": 15,
+      "prob_profit": 0.521,
+      "expected_return_pct": 1.12,
+      "stock_history": {
+        "trades": 35,
+        "win_rate": 0.543,
+        "avg_return_pct": 1.39,
+        "profit_factor": 2.15
+      },
+      "indicators": {
+        "rsi2": 4.4,
+        "rsi14": 39.4,
+        "pct_above_200d": 6.3,
+        "atr": 1.34
+      },
+      "next_earnings": "2027-03-03"
+    }
+  ],
+  "runners_up": [
+    {
+      "ticker": "IFC.TO",
+      "name": "Intact Financial Corporation",
+      "sector": "Financial Services",
+      "setup": "reclaim",
+      "setup_desc": "Pullback reclaim of 20-day EMA with MACD turning up",
+      "last_close": 279.08,
+      "stop": 268.76,
+      "target": 294.56,
+      "reward_risk": 1.5,
+      "risk_pct": 3.7,
+      "max_hold_days": 15,
+      "prob_profit": 0.559,
+      "expected_return_pct": 0.76,
+      "stock_history": {
+        "trades": 31,
+        "win_rate": 0.581,
+        "avg_return_pct": 0.88,
+        "profit_factor": 1.76
+      },
+      "indicators": {
+        "rsi2": 75.8,
+        "rsi14": 57.1,
+        "pct_above_200d": 5.2,
+        "atr": 5.16
+      },
+      "next_earnings": "2027-02-09"
+    },
+    {
+      "ticker": "TRP.TO",
+      "name": "TC Energy Corporation",
+      "sector": "Energy",
+      "setup": "reclaim",
+      "setup_desc": "Pullback reclaim of 20-day EMA with MACD turning up",
+      "last_close": 93.04,
+      "stop": 89.59,
+      "target": 98.22,
+      "reward_risk": 1.5,
+      "risk_pct": 3.71,
+      "max_hold_days": 15,
+      "prob_profit": 0.519,
+      "expected_return_pct": 0.74,
+      "stock_history": {
+        "trades": 23,
+        "win_rate": 0.522,
+        "avg_return_pct": 0.9,
+        "profit_factor": 1.6
+      },
+      "indicators": {
+        "rsi2": 71.1,
+        "rsi14": 54.1,
+        "pct_above_200d": 4.5,
+        "atr": 1.73
+      }
+    },
+    {
+      "ticker": "PPL.TO",
+      "name": "Pembina Pipeline Corporation",
+      "sector": "Energy",
+      "setup": "reclaim",
+      "setup_desc": "Pullback reclaim of 20-day EMA with MACD turning up",
+      "last_close": 71.71,
+      "stop": 69.02,
+      "target": 75.75,
+      "reward_risk": 1.5,
+      "risk_pct": 3.75,
+      "max_hold_days": 15,
+      "prob_profit": 0.506,
+      "expected_return_pct": 0.48,
+      "stock_history": {
+        "trades": 22,
+        "win_rate": 0.5,
+        "avg_return_pct": 0.46,
+        "profit_factor": 1.31
+      },
+      "indicators": {
+        "rsi2": 74.5,
+        "rsi14": 53.9,
+        "pct_above_200d": 9.9,
+        "atr": 1.35
+      }
+    },
+    {
+      "ticker": "EMA.TO",
+      "name": "Emera Incorporated",
+      "sector": "Utilities",
+      "setup": "dip",
+      "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
+      "last_close": 73.21,
+      "stop": 70.96,
+      "target": 76.59,
+      "reward_risk": 1.5,
+      "risk_pct": 3.08,
+      "max_hold_days": 15,
+      "prob_profit": 0.501,
+      "expected_return_pct": 0.72,
+      "stock_history": {
+        "trades": 25,
+        "win_rate": 0.52,
+        "avg_return_pct": 0.85,
+        "profit_factor": 1.75
+      },
+      "indicators": {
+        "rsi2": 9.5,
+        "rsi14": 49.2,
+        "pct_above_200d": 3.5,
+        "atr": 1.13
+      }
+    },
+    {
+      "ticker": "WN.TO",
+      "name": "George Weston Limited",
+      "sector": "Consumer Staples",
+      "setup": "dip",
+      "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
+      "last_close": 115.23,
+      "stop": 110.83,
+      "target": 121.83,
+      "reward_risk": 1.5,
+      "risk_pct": 3.82,
+      "max_hold_days": 15,
+      "prob_profit": 0.472,
+      "expected_return_pct": 0.51,
+      "stock_history": {
+        "trades": 36,
+        "win_rate": 0.472,
+        "avg_return_pct": 0.51,
+        "profit_factor": 1.33
+      },
+      "indicators": {
+        "rsi2": 2.8,
+        "rsi14": 48.9,
+        "pct_above_200d": 12.9,
+        "atr": 2.2
+      }
+    }
+  ],
+  "skipped_for_earnings": [],
+  "setup_stats_all_stocks": {
+    "dip": {
+      "trades": 1405,
+      "win_rate": 0.47,
+      "avg_return_pct": 0.49
+    },
+    "reclaim": {
+      "trades": 1301,
+      "win_rate": 0.516,
+      "avg_return_pct": 0.51
+    },
+    "breakout": {
+      "trades": 295,
+      "win_rate": 0.492,
+      "avg_return_pct": 0.27
+    }
+  },
+  "track_record": {
+    "closed": 3,
+    "win_rate": 0.0,
+    "avg_return_pct": -4.28,
+    "open": 14
+  },
+  "disclaimer": "Historical hit rates of mechanical rules; not investment advice."
+}
