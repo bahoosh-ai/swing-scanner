@@ -1,28 +1,21 @@
-# S&P/TSX 60 swing picks for 2026-12-18 close
+# S&P/TSX 60 swing picks for 2026-12-21 close
 
 **Market:** Risk-on: S&P/TSX 60 above its 200-day average.
 
-## 1. FFH.TO — Fairfax Financial Holdings Limited (Financial Services)
-- Setup: 55-day high breakout on 1.5x volume
-- Last close C$2902.14 · Stop C$2772.61 (-4.46%) · Target C$3096.44 · R:R 1.5
-- Estimated probability of profit: **56%** (stock's own record 9 trades, 67% wins)
-- Expected return per trade: 1.03% · Max hold 15 days
-- Next earnings: not within window / unknown
-
-## 2. CCL-B.TO — CCL Industries Inc. (Consumer Cyclical)
+## 1. SAP.TO — Saputo Inc. (Consumer Staples)
 - Setup: Oversold dip in uptrend (RSI-2 < 10, above 200-day)
-- Last close C$101.72 · Stop C$97.47 (-4.18%) · Target C$108.1 · R:R 1.5
-- Estimated probability of profit: **54%** (stock's own record 20 trades, 60% wins)
-- Expected return per trade: 1.0% · Max hold 15 days
-- Next earnings: not within window / unknown
+- Last close C$43.64 · Stop C$41.96 (-3.85%) · Target C$46.16 · R:R 1.5
+- Estimated probability of profit: **42%** (stock's own record 18 trades, 39% wins)
+- Expected return per trade: 0.09% · Max hold 15 days
+- Next earnings: 2027-02-04
 
-## 3. SU.TO — Suncor Energy Inc. (Energy)
-- Setup: Pullback reclaim of 20-day EMA with MACD turning up
-- Last close C$95.19 · Stop C$90.27 (-5.17%) · Target C$102.57 · R:R 1.5
-- Estimated probability of profit: **54%** (stock's own record 29 trades, 55% wins)
-- Expected return per trade: 0.59% · Max hold 15 days
-- Next earnings: not within window / unknown
+## 2. CTC-A.TO — Canadian Tire Corporation Limited (Consumer Cyclical)
+- Setup: Oversold dip in uptrend (RSI-2 < 10, above 200-day)
+- Last close C$205.39 · Stop C$195.98 (-4.58%) · Target C$219.51 · R:R 1.5
+- Estimated probability of profit: **42%** (stock's own record 21 trades, 38% wins)
+- Expected return per trade: 0.14% · Max hold 15 days
+- Next earnings: 2027-02-18
 
-**Track record so far:** 3 closed picks, 0% profitable, avg -4.28% per trade.
+**Track record so far:** 5 closed picks, 20% profitable, avg -2.1% per trade.
 
 _Historical hit rates of mechanical rules; not investment advice._

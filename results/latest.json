@@ -2,13 +2,13 @@
   "market": "us",
   "market_label": "S&P 500",
   "currency": "US$",
-  "generated_utc": "2026-12-21 11:54",
-  "data_date": "2026-12-18",
+  "generated_utc": "2026-12-22 11:52",
+  "data_date": "2026-12-21",
   "offline_test": false,
   "universe_size": 500,
-  "signals_today": 24,
+  "signals_today": 12,
   "market_regime": {
-    "spy_close": 727.39,
+    "spy_close": 731.48,
     "spy_above_200d": false,
     "note": "Caution: S&P 500 is below its 200-day average; long setups historically fail more often."
   },
@@ -20,252 +20,255 @@
   },
   "picks": [
     {
-      "ticker": "ICE",
-      "name": "Intercontinental Exchange",
+      "ticker": "UPS",
+      "name": "United Parcel Service",
+      "sector": "Industrials",
+      "setup": "reclaim",
+      "setup_desc": "Pullback reclaim of 20-day EMA with MACD turning up",
+      "last_close": 112.34,
+      "stop": 106.94,
+      "target": 120.44,
+      "reward_risk": 1.5,
+      "risk_pct": 4.8,
+      "max_hold_days": 15,
+      "prob_profit": 0.559,
+      "expected_return_pct": 0.78,
+      "stock_history": {
+        "trades": 8,
+        "win_rate": 0.75,
+        "avg_return_pct": 1.97,
+        "profit_factor": 2.36
+      },
+      "indicators": {
+        "rsi2": 95.1,
+        "rsi14": 54.9,
+        "pct_above_200d": 10.3,
+        "atr": 2.7
+      },
+      "next_earnings": "2027-01-26"
+    },
+    {
+      "ticker": "MCO",
+      "name": "Moody's Corporation",
       "sector": "Financials",
       "setup": "reclaim",
       "setup_desc": "Pullback reclaim of 20-day EMA with MACD turning up",
-      "last_close": 176.31,
-      "stop": 169.46,
-      "target": 186.58,
+      "last_close": 479.14,
+      "stop": 454.39,
+      "target": 516.26,
       "reward_risk": 1.5,
-      "risk_pct": 3.88,
+      "risk_pct": 5.17,
       "max_hold_days": 15,
-      "prob_profit": 0.596,
-      "expected_return_pct": 1.22,
+      "prob_profit": 0.496,
+      "expected_return_pct": 0.43,
       "stock_history": {
-        "trades": 20,
-        "win_rate": 0.7,
-        "avg_return_pct": 2.01,
-        "profit_factor": 3.84
+        "trades": 23,
+        "win_rate": 0.522,
+        "avg_return_pct": 0.62,
+        "profit_factor": 1.44
       },
       "indicators": {
-        "rsi2": 75.6,
-        "rsi14": 52.7,
-        "pct_above_200d": 13.5,
-        "atr": 3.42
+        "rsi2": 90.8,
+        "rsi14": 49.1,
+        "pct_above_200d": 2.5,
+        "atr": 12.37
       },
-      "next_earnings": null
+      "next_earnings": "2027-02-17"
     },
     {
-      "ticker": "MCK",
-      "name": "McKesson",
+      "ticker": "LLY",
+      "name": "Lilly (Eli)",
       "sector": "Health Care",
-      "setup": "reclaim",
-      "setup_desc": "Pullback reclaim of 20-day EMA with MACD turning up",
-      "last_close": 1058.97,
-      "stop": 1011.25,
-      "target": 1130.56,
+      "setup": "dip",
+      "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
+      "last_close": 1314.47,
+      "stop": 1245.04,
+      "target": 1418.62,
       "reward_risk": 1.5,
-      "risk_pct": 4.51,
+      "risk_pct": 5.28,
       "max_hold_days": 15,
-      "prob_profit": 0.578,
-      "expected_return_pct": 0.95,
+      "prob_profit": 0.482,
+      "expected_return_pct": 0.53,
       "stock_history": {
-        "trades": 28,
-        "win_rate": 0.643,
-        "avg_return_pct": 1.37,
-        "profit_factor": 2.04
+        "trades": 33,
+        "win_rate": 0.485,
+        "avg_return_pct": 0.56,
+        "profit_factor": 1.27
       },
       "indicators": {
-        "rsi2": 79.2,
-        "rsi14": 51.6,
-        "pct_above_200d": 19.2,
-        "atr": 23.86
+        "rsi2": 0.9,
+        "rsi14": 38.0,
+        "pct_above_200d": 14.2,
+        "atr": 34.72
       },
-      "next_earnings": null
-    },
-    {
-      "ticker": "MO",
-      "name": "Altria",
-      "sector": "Consumer Staples",
-      "setup": "reclaim",
-      "setup_desc": "Pullback reclaim of 20-day EMA with MACD turning up",
-      "last_close": 76.39,
-      "stop": 72.94,
-      "target": 81.57,
-      "reward_risk": 1.5,
-      "risk_pct": 4.52,
-      "max_hold_days": 15,
-      "prob_profit": 0.555,
-      "expected_return_pct": 0.82,
-      "stock_history": {
-        "trades": 19,
-        "win_rate": 0.632,
-        "avg_return_pct": 1.35,
-        "profit_factor": 2.11
-      },
-      "indicators": {
-        "rsi2": 79.9,
-        "rsi14": 50.8,
-        "pct_above_200d": 9.6,
-        "atr": 1.73
-      },
-      "next_earnings": null
+      "next_earnings": "2027-02-03"
     }
   ],
   "runners_up": [
     {
-      "ticker": "BRK-B",
-      "name": "Berkshire Hathaway",
-      "sector": "Financials",
+      "ticker": "ECL",
+      "name": "Ecolab",
+      "sector": "Materials",
       "setup": "reclaim",
       "setup_desc": "Pullback reclaim of 20-day EMA with MACD turning up",
-      "last_close": 576.17,
-      "stop": 558.07,
-      "target": 603.31,
+      "last_close": 303.39,
+      "stop": 290.24,
+      "target": 323.11,
       "reward_risk": 1.5,
-      "risk_pct": 3.14,
+      "risk_pct": 4.33,
       "max_hold_days": 15,
-      "prob_profit": 0.585,
-      "expected_return_pct": 0.83,
+      "prob_profit": 0.482,
+      "expected_return_pct": 0.24,
       "stock_history": {
-        "trades": 19,
-        "win_rate": 0.684,
-        "avg_return_pct": 1.36,
-        "profit_factor": 2.67
+        "trades": 22,
+        "win_rate": 0.5,
+        "avg_return_pct": 0.3,
+        "profit_factor": 1.2
       },
       "indicators": {
-        "rsi2": 92.7,
-        "rsi14": 56.8,
-        "pct_above_200d": 13.1,
-        "atr": 9.05
-      },
-      "next_earnings": null
+        "rsi2": 87.5,
+        "rsi14": 51.4,
+        "pct_above_200d": 9.6,
+        "atr": 6.57
+      }
     },
     {
-      "ticker": "CBOE",
-      "name": "Cboe Global Markets",
+      "ticker": "BLK",
+      "name": "BlackRock",
       "sector": "Financials",
       "setup": "reclaim",
       "setup_desc": "Pullback reclaim of 20-day EMA with MACD turning up",
-      "last_close": 370.69,
-      "stop": 348.63,
-      "target": 403.77,
+      "last_close": 1117.8,
+      "stop": 1061.85,
+      "target": 1201.73,
       "reward_risk": 1.5,
-      "risk_pct": 5.95,
+      "risk_pct": 5.01,
       "max_hold_days": 15,
-      "prob_profit": 0.562,
-      "expected_return_pct": 0.76,
+      "prob_profit": 0.48,
+      "expected_return_pct": 0.1,
       "stock_history": {
-        "trades": 31,
-        "win_rate": 0.613,
-        "avg_return_pct": 1.05,
-        "profit_factor": 1.76
+        "trades": 18,
+        "win_rate": 0.5,
+        "avg_return_pct": 0.06,
+        "profit_factor": 1.03
       },
       "indicators": {
-        "rsi2": 70.6,
-        "rsi14": 55.1,
-        "pct_above_200d": 21.3,
-        "atr": 11.03
-      },
-      "next_earnings": null
+        "rsi2": 93.5,
+        "rsi14": 48.7,
+        "pct_above_200d": 5.0,
+        "atr": 27.98
+      }
     },
     {
-      "ticker": "AJG",
-      "name": "Arthur J. Gallagher & Co.",
+      "ticker": "HAS",
+      "name": "Hasbro",
+      "sector": "Consumer Discretionary",
+      "setup": "dip",
+      "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
+      "last_close": 105.07,
+      "stop": 96.91,
+      "target": 117.31,
+      "reward_risk": 1.5,
+      "risk_pct": 7.77,
+      "max_hold_days": 15,
+      "prob_profit": 0.474,
+      "expected_return_pct": 0.01,
+      "stock_history": {
+        "trades": 17,
+        "win_rate": 0.471,
+        "avg_return_pct": -0.41,
+        "profit_factor": 0.85
+      },
+      "indicators": {
+        "rsi2": 2.7,
+        "rsi14": 35.2,
+        "pct_above_200d": 10.6,
+        "atr": 4.08
+      }
+    },
+    {
+      "ticker": "MA",
+      "name": "Mastercard",
       "sector": "Financials",
       "setup": "reclaim",
       "setup_desc": "Pullback reclaim of 20-day EMA with MACD turning up",
-      "last_close": 280.49,
-      "stop": 265.8,
-      "target": 302.53,
+      "last_close": 658.99,
+      "stop": 633.47,
+      "target": 697.26,
+      "reward_risk": 1.5,
+      "risk_pct": 3.87,
+      "max_hold_days": 15,
+      "prob_profit": 0.471,
+      "expected_return_pct": 0.36,
+      "stock_history": {
+        "trades": 25,
+        "win_rate": 0.48,
+        "avg_return_pct": 0.49,
+        "profit_factor": 1.31
+      },
+      "indicators": {
+        "rsi2": 88.1,
+        "rsi14": 53.6,
+        "pct_above_200d": 18.3,
+        "atr": 12.76
+      }
+    },
+    {
+      "ticker": "COP",
+      "name": "ConocoPhillips",
+      "sector": "Energy",
+      "setup": "reclaim",
+      "setup_desc": "Pullback reclaim of 20-day EMA with MACD turning up",
+      "last_close": 132.37,
+      "stop": 125.44,
+      "target": 142.77,
       "reward_risk": 1.5,
       "risk_pct": 5.24,
       "max_hold_days": 15,
-      "prob_profit": 0.52,
-      "expected_return_pct": 0.21,
+      "prob_profit": 0.468,
+      "expected_return_pct": 0.32,
       "stock_history": {
-        "trades": 29,
-        "win_rate": 0.552,
-        "avg_return_pct": 0.23,
-        "profit_factor": 1.13
+        "trades": 21,
+        "win_rate": 0.476,
+        "avg_return_pct": 0.45,
+        "profit_factor": 1.17
       },
       "indicators": {
-        "rsi2": 92.1,
-        "rsi14": 51.7,
-        "pct_above_200d": 17.2,
-        "atr": 7.35
-      }
-    },
-    {
-      "ticker": "WST",
-      "name": "West Pharmaceutical Services",
-      "sector": "Health Care",
-      "setup": "reclaim",
-      "setup_desc": "Pullback reclaim of 20-day EMA with MACD turning up",
-      "last_close": 376.83,
-      "stop": 352.8,
-      "target": 412.88,
-      "reward_risk": 1.5,
-      "risk_pct": 6.38,
-      "max_hold_days": 15,
-      "prob_profit": 0.514,
-      "expected_return_pct": 0.54,
-      "stock_history": {
-        "trades": 12,
-        "win_rate": 0.583,
-        "avg_return_pct": 1.01,
-        "profit_factor": 1.5
-      },
-      "indicators": {
-        "rsi2": 62.7,
-        "rsi14": 49.4,
-        "pct_above_200d": 11.8,
-        "atr": 12.02
-      }
-    },
-    {
-      "ticker": "SPGI",
-      "name": "S&P Global",
-      "sector": "Financials",
-      "setup": "reclaim",
-      "setup_desc": "Pullback reclaim of 20-day EMA with MACD turning up",
-      "last_close": 461.33,
-      "stop": 439.1,
-      "target": 494.67,
-      "reward_risk": 1.5,
-      "risk_pct": 4.82,
-      "max_hold_days": 15,
-      "prob_profit": 0.511,
-      "expected_return_pct": 0.16,
-      "stock_history": {
-        "trades": 18,
-        "win_rate": 0.556,
-        "avg_return_pct": 0.16,
-        "profit_factor": 1.11
-      },
-      "indicators": {
-        "rsi2": 86.1,
-        "rsi14": 52.5,
-        "pct_above_200d": 10.1,
-        "atr": 11.11
+        "rsi2": 93.2,
+        "rsi14": 48.2,
+        "pct_above_200d": 6.0,
+        "atr": 3.47
       }
     }
   ],
-  "skipped_for_earnings": [],
+  "skipped_for_earnings": [
+    {
+      "ticker": "DAL",
+      "reason": "earnings 2027-01-13"
+    }
+  ],
   "setup_stats_all_stocks": {
     "dip": {
-      "trades": 10511,
+      "trades": 10509,
       "win_rate": 0.477,
       "avg_return_pct": 0.49
     },
     "reclaim": {
-      "trades": 9377,
-      "win_rate": 0.458,
-      "avg_return_pct": 0.16
+      "trades": 9389,
+      "win_rate": 0.457,
+      "avg_return_pct": 0.15
     },
     "breakout": {
-      "trades": 2070,
-      "win_rate": 0.479,
-      "avg_return_pct": 0.48
+      "trades": 2069,
+      "win_rate": 0.478,
+      "avg_return_pct": 0.47
     }
   },
   "track_record": {
     "closed": 11,
     "win_rate": 0.0,
     "avg_return_pct": -5.09,
-    "open": 16
+    "open": 19
   },
   "disclaimer": "Historical hit rates of mechanical rules; not investment advice."
 }
