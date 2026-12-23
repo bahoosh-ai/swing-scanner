@@ -1,0 +1,48 @@
+{
+  "market": "us",
+  "market_label": "S&P 500",
+  "currency": "US$",
+  "generated_utc": "2026-12-23 11:51",
+  "data_date": "2026-12-22",
+  "offline_test": false,
+  "universe_size": 500,
+  "signals_today": 0,
+  "market_regime": {
+    "spy_close": 731.48,
+    "spy_above_200d": false,
+    "note": "Caution: S&P 500 is below its 200-day average; long setups historically fail more often."
+  },
+  "rules": {
+    "entry": "next session open (or a limit near last close)",
+    "stop_atr": 2.0,
+    "target_atr": 3.0,
+    "max_hold_days": 15
+  },
+  "picks": [],
+  "runners_up": [],
+  "skipped_for_earnings": [],
+  "setup_stats_all_stocks": {
+    "dip": {
+      "trades": 10539,
+      "win_rate": 0.478,
+      "avg_return_pct": 0.5
+    },
+    "reclaim": {
+      "trades": 9423,
+      "win_rate": 0.457,
+      "avg_return_pct": 0.16
+    },
+    "breakout": {
+      "trades": 2076,
+      "win_rate": 0.477,
+      "avg_return_pct": 0.46
+    }
+  },
+  "track_record": {
+    "closed": 11,
+    "win_rate": 0.0,
+    "avg_return_pct": -5.09,
+    "open": 19
+  },
+  "disclaimer": "Historical hit rates of mechanical rules; not investment advice."
+}

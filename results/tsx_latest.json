@@ -2,11 +2,11 @@
   "market": "tsx",
   "market_label": "S&P/TSX 60",
   "currency": "C$",
-  "generated_utc": "2026-12-22 11:52",
-  "data_date": "2026-12-21",
+  "generated_utc": "2026-12-23 11:51",
+  "data_date": "2026-12-22",
   "offline_test": false,
   "universe_size": 58,
-  "signals_today": 2,
+  "signals_today": 0,
   "market_regime": {
     "spy_close": 52.24,
     "spy_above_200d": true,
@@ -18,64 +18,7 @@
     "target_atr": 3.0,
     "max_hold_days": 15
   },
-  "picks": [
-    {
-      "ticker": "SAP.TO",
-      "name": "Saputo Inc.",
-      "sector": "Consumer Staples",
-      "setup": "dip",
-      "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
-      "last_close": 43.64,
-      "stop": 41.96,
-      "target": 46.16,
-      "reward_risk": 1.5,
-      "risk_pct": 3.85,
-      "max_hold_days": 15,
-      "prob_profit": 0.425,
-      "expected_return_pct": 0.09,
-      "stock_history": {
-        "trades": 18,
-        "win_rate": 0.389,
-        "avg_return_pct": -0.23,
-        "profit_factor": 0.9
-      },
-      "indicators": {
-        "rsi2": 0.4,
-        "rsi14": 42.5,
-        "pct_above_200d": 5.8,
-        "atr": 0.84
-      },
-      "next_earnings": "2027-02-04"
-    },
-    {
-      "ticker": "CTC-A.TO",
-      "name": "Canadian Tire Corporation Limited",
-      "sector": "Consumer Cyclical",
-      "setup": "dip",
-      "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
-      "last_close": 205.39,
-      "stop": 195.98,
-      "target": 219.51,
-      "reward_risk": 1.5,
-      "risk_pct": 4.58,
-      "max_hold_days": 15,
-      "prob_profit": 0.418,
-      "expected_return_pct": 0.14,
-      "stock_history": {
-        "trades": 21,
-        "win_rate": 0.381,
-        "avg_return_pct": -0.11,
-        "profit_factor": 0.94
-      },
-      "indicators": {
-        "rsi2": 1.5,
-        "rsi14": 31.7,
-        "pct_above_200d": 6.3,
-        "atr": 4.71
-      },
-      "next_earnings": "2027-02-18"
-    }
-  ],
+  "picks": [],
   "runners_up": [],
   "skipped_for_earnings": [],
   "setup_stats_all_stocks": {
@@ -90,9 +33,9 @@
       "avg_return_pct": 0.52
     },
     "breakout": {
-      "trades": 293,
-      "win_rate": 0.491,
-      "avg_return_pct": 0.26
+      "trades": 292,
+      "win_rate": 0.497,
+      "avg_return_pct": 0.27
     }
   },
   "track_record": {
