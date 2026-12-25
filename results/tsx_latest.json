@@ -2,13 +2,13 @@
   "market": "tsx",
   "market_label": "S&P/TSX 60",
   "currency": "C$",
-  "generated_utc": "2026-12-24 11:53",
-  "data_date": "2026-12-23",
+  "generated_utc": "2026-12-25 11:47",
+  "data_date": "2026-12-24",
   "offline_test": false,
   "universe_size": 58,
-  "signals_today": 5,
+  "signals_today": 2,
   "market_regime": {
-    "spy_close": 52.9,
+    "spy_close": 53.24,
     "spy_above_200d": true,
     "note": "Risk-on: S&P/TSX 60 above its 200-day average."
   },
@@ -20,146 +20,63 @@
   },
   "picks": [
     {
-      "ticker": "TRP.TO",
-      "name": "TC Energy Corporation",
-      "sector": "Energy",
-      "setup": "breakout",
-      "setup_desc": "55-day high breakout on 1.5x volume",
-      "last_close": 98.15,
-      "stop": 94.64,
-      "target": 103.42,
-      "reward_risk": 1.5,
-      "risk_pct": 3.58,
-      "max_hold_days": 15,
-      "prob_profit": 0.553,
-      "expected_return_pct": 0.58,
-      "stock_history": {
-        "trades": 4,
-        "win_rate": 0.75,
-        "avg_return_pct": 1.55,
-        "profit_factor": 2.78
-      },
-      "indicators": {
-        "rsi2": 98.1,
-        "rsi14": 68.9,
-        "pct_above_200d": 9.9,
-        "atr": 1.76
-      },
-      "next_earnings": "2027-02-12"
-    },
-    {
-      "ticker": "FNV.TO",
-      "name": "Franco-Nevada Corporation",
-      "sector": "Basic Materials",
+      "ticker": "DOL.TO",
+      "name": "Dollarama Inc.",
+      "sector": "Consumer Staples",
       "setup": "reclaim",
       "setup_desc": "Pullback reclaim of 20-day EMA with MACD turning up",
-      "last_close": 365.7,
-      "stop": 344.44,
-      "target": 397.59,
+      "last_close": 222.75,
+      "stop": 213.72,
+      "target": 236.3,
       "reward_risk": 1.5,
-      "risk_pct": 5.81,
+      "risk_pct": 4.06,
       "max_hold_days": 15,
-      "prob_profit": 0.535,
-      "expected_return_pct": 1.27,
+      "prob_profit": 0.541,
+      "expected_return_pct": 0.71,
       "stock_history": {
-        "trades": 20,
-        "win_rate": 0.55,
-        "avg_return_pct": 1.83,
-        "profit_factor": 1.87
+        "trades": 38,
+        "win_rate": 0.553,
+        "avg_return_pct": 0.8,
+        "profit_factor": 1.51
       },
       "indicators": {
-        "rsi2": 83.0,
-        "rsi14": 53.4,
-        "pct_above_200d": 9.6,
-        "atr": 10.63
+        "rsi2": 90.5,
+        "rsi14": 55.0,
+        "pct_above_200d": 17.2,
+        "atr": 4.52
       },
-      "next_earnings": "2027-03-10"
+      "next_earnings": "2027-03-23"
     },
     {
-      "ticker": "CNR.TO",
-      "name": "Canadian National Railway Company",
-      "sector": "Industrials",
+      "ticker": "MFC.TO",
+      "name": "Manulife Financial Corporation",
+      "sector": "Financial Services",
       "setup": "reclaim",
       "setup_desc": "Pullback reclaim of 20-day EMA with MACD turning up",
-      "last_close": 176.08,
-      "stop": 170.09,
-      "target": 185.07,
+      "last_close": 58.83,
+      "stop": 56.89,
+      "target": 61.74,
       "reward_risk": 1.5,
-      "risk_pct": 3.4,
+      "risk_pct": 3.29,
       "max_hold_days": 15,
       "prob_profit": 0.492,
-      "expected_return_pct": 0.25,
+      "expected_return_pct": 0.45,
       "stock_history": {
-        "trades": 19,
-        "win_rate": 0.474,
-        "avg_return_pct": 0.04,
-        "profit_factor": 1.02
+        "trades": 23,
+        "win_rate": 0.478,
+        "avg_return_pct": 0.42,
+        "profit_factor": 1.22
       },
       "indicators": {
-        "rsi2": 95.4,
-        "rsi14": 51.3,
-        "pct_above_200d": 6.5,
-        "atr": 3.0
+        "rsi2": 94.7,
+        "rsi14": 48.8,
+        "pct_above_200d": 3.7,
+        "atr": 0.97
       },
-      "next_earnings": "2027-01-29"
+      "next_earnings": "2027-02-17"
     }
   ],
-  "runners_up": [
-    {
-      "ticker": "MG.TO",
-      "name": "Magna International Inc.",
-      "sector": "Consumer Cyclical",
-      "setup": "reclaim",
-      "setup_desc": "Pullback reclaim of 20-day EMA with MACD turning up",
-      "last_close": 88.15,
-      "stop": 83.14,
-      "target": 95.66,
-      "reward_risk": 1.5,
-      "risk_pct": 5.68,
-      "max_hold_days": 15,
-      "prob_profit": 0.49,
-      "expected_return_pct": 0.14,
-      "stock_history": {
-        "trades": 15,
-        "win_rate": 0.467,
-        "avg_return_pct": -0.24,
-        "profit_factor": 0.91
-      },
-      "indicators": {
-        "rsi2": 91.7,
-        "rsi14": 49.8,
-        "pct_above_200d": 0.5,
-        "atr": 2.5
-      }
-    },
-    {
-      "ticker": "SAP.TO",
-      "name": "Saputo Inc.",
-      "sector": "Consumer Staples",
-      "setup": "dip",
-      "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
-      "last_close": 43.03,
-      "stop": 41.39,
-      "target": 45.49,
-      "reward_risk": 1.5,
-      "risk_pct": 3.81,
-      "max_hold_days": 15,
-      "prob_profit": 0.413,
-      "expected_return_pct": 0.07,
-      "stock_history": {
-        "trades": 19,
-        "win_rate": 0.368,
-        "avg_return_pct": -0.26,
-        "profit_factor": 0.88
-      },
-      "indicators": {
-        "rsi2": 8.2,
-        "rsi14": 36.9,
-        "pct_above_200d": 4.3,
-        "atr": 0.82
-      }
-    }
-  ],
+  "runners_up": [],
   "skipped_for_earnings": [],
   "setup_stats_all_stocks": {
     "dip": {
@@ -168,21 +85,21 @@
       "avg_return_pct": 0.48
     },
     "reclaim": {
-      "trades": 1297,
-      "win_rate": 0.514,
-      "avg_return_pct": 0.51
+      "trades": 1299,
+      "win_rate": 0.513,
+      "avg_return_pct": 0.5
     },
     "breakout": {
       "trades": 290,
       "win_rate": 0.5,
-      "avg_return_pct": 0.32
+      "avg_return_pct": 0.33
     }
   },
   "track_record": {
     "closed": 6,
     "win_rate": 0.333,
     "avg_return_pct": -0.87,
-    "open": 19
+    "open": 21
   },
   "disclaimer": "Historical hit rates of mechanical rules; not investment advice."
 }

@@ -1,28 +1,28 @@
-# S&P 500 swing picks for 2026-12-23 close
+# S&P 500 swing picks for 2026-12-24 close
 
 **Market:** Risk-on: S&P 500 above its 200-day average.
 
-## 1. CMG — Chipotle Mexican Grill (Consumer Discretionary)
+## 1. EVRG — Evergy (Utilities)
 - Setup: Pullback reclaim of 20-day EMA with MACD turning up
-- Last close US$37.04 · Stop US$34.36 (-7.22%) · Target US$41.05 · R:R 1.5
-- Estimated probability of profit: **55%** (stock's own record 14 trades, 64% wins)
-- Expected return per trade: 0.37% · Max hold 15 days
-- Next earnings: 2027-02-02
+- Last close US$84.62 · Stop US$81.84 (-3.28%) · Target US$88.79 · R:R 1.5
+- Estimated probability of profit: **58%** (stock's own record 26 trades, 65% wins)
+- Expected return per trade: 0.76% · Max hold 15 days
+- Next earnings: 2027-02-18
 
-## 2. WAB — Wabtec (Industrials)
+## 2. WRB — W. R. Berkley Corporation (Financials)
 - Setup: Pullback reclaim of 20-day EMA with MACD turning up
-- Last close US$289.51 · Stop US$275.18 (-4.95%) · Target US$311.01 · R:R 1.5
-- Estimated probability of profit: **54%** (stock's own record 29 trades, 59% wins)
-- Expected return per trade: 0.97% · Max hold 15 days
-- Next earnings: 2027-02-10
+- Last close US$74.86 · Stop US$72.05 (-3.76%) · Target US$79.08 · R:R 1.5
+- Estimated probability of profit: **57%** (stock's own record 23 trades, 65% wins)
+- Expected return per trade: 1.25% · Max hold 15 days
+- Next earnings: 2027-01-25
 
-## 3. ROIV — Roivant Sciences (Health Care)
+## 3. VEEV — Veeva Systems (Health Care)
 - Setup: Pullback reclaim of 20-day EMA with MACD turning up
-- Last close US$43.24 · Stop US$40.33 (-6.74%) · Target US$47.61 · R:R 1.5
-- Estimated probability of profit: **54%** (stock's own record 18 trades, 61% wins)
-- Expected return per trade: 2.06% · Max hold 15 days
-- Next earnings: 2027-02-04
+- Last close US$274.38 · Stop US$257.7 (-6.08%) · Target US$299.4 · R:R 1.5
+- Estimated probability of profit: **56%** (stock's own record 15 trades, 67% wins)
+- Expected return per trade: 1.1% · Max hold 15 days
+- Next earnings: 2027-03-10
 
-**Track record so far:** 12 closed picks, 8% profitable, avg -3.69% per trade.
+**Track record so far:** 14 closed picks, 21% profitable, avg -2.26% per trade.
 
 _Historical hit rates of mechanical rules; not investment advice._
