@@ -2,7 +2,7 @@
   "market": "us",
   "market_label": "S&P 500",
   "currency": "US$",
-  "generated_utc": "2026-12-25 11:47",
+  "generated_utc": "2026-12-28 11:55",
   "data_date": "2026-12-24",
   "offline_test": false,
   "universe_size": 500,
@@ -254,7 +254,7 @@
       "avg_return_pct": 0.16
     },
     "breakout": {
-      "trades": 2068,
+      "trades": 2070,
       "win_rate": 0.48,
       "avg_return_pct": 0.49
     }
