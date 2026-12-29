@@ -2,7 +2,7 @@
   "market": "tsx",
   "market_label": "S&P/TSX 60",
   "currency": "C$",
-  "generated_utc": "2026-12-28 11:55",
+  "generated_utc": "2026-12-29 11:53",
   "data_date": "2026-12-24",
   "offline_test": false,
   "universe_size": 58,
@@ -92,7 +92,7 @@
     "breakout": {
       "trades": 291,
       "win_rate": 0.495,
-      "avg_return_pct": 0.26
+      "avg_return_pct": 0.27
     }
   },
   "track_record": {

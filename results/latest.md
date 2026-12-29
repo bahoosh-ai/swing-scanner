@@ -1,28 +1,28 @@
-# S&P 500 swing picks for 2026-12-24 close
+# S&P 500 swing picks for 2026-12-28 close
 
 **Market:** Risk-on: S&P 500 above its 200-day average.
 
-## 1. EVRG — Evergy (Utilities)
+## 1. FDS — FactSet (Financials)
 - Setup: Pullback reclaim of 20-day EMA with MACD turning up
-- Last close US$84.62 · Stop US$81.84 (-3.28%) · Target US$88.79 · R:R 1.5
-- Estimated probability of profit: **58%** (stock's own record 26 trades, 65% wins)
-- Expected return per trade: 0.76% · Max hold 15 days
-- Next earnings: 2027-02-18
-
-## 2. WRB — W. R. Berkley Corporation (Financials)
-- Setup: Pullback reclaim of 20-day EMA with MACD turning up
-- Last close US$74.86 · Stop US$72.05 (-3.76%) · Target US$79.08 · R:R 1.5
-- Estimated probability of profit: **57%** (stock's own record 23 trades, 65% wins)
-- Expected return per trade: 1.25% · Max hold 15 days
-- Next earnings: 2027-01-25
-
-## 3. VEEV — Veeva Systems (Health Care)
-- Setup: Pullback reclaim of 20-day EMA with MACD turning up
-- Last close US$274.38 · Stop US$257.7 (-6.08%) · Target US$299.4 · R:R 1.5
+- Last close US$312.78 · Stop US$289.69 (-7.38%) · Target US$347.41 · R:R 1.5
 - Estimated probability of profit: **56%** (stock's own record 15 trades, 67% wins)
-- Expected return per trade: 1.1% · Max hold 15 days
-- Next earnings: 2027-03-10
+- Expected return per trade: 0.91% · Max hold 15 days
+- Next earnings: 2027-03-30
 
-**Track record so far:** 14 closed picks, 21% profitable, avg -2.26% per trade.
+## 2. SPG — Simon Property Group (Real Estate)
+- Setup: Pullback reclaim of 20-day EMA with MACD turning up
+- Last close US$224.09 · Stop US$217.14 (-3.1%) · Target US$234.51 · R:R 1.5
+- Estimated probability of profit: **52%** (stock's own record 21 trades, 57% wins)
+- Expected return per trade: 0.52% · Max hold 15 days
+- Next earnings: 2027-02-01
+
+## 3. MRNA — Moderna (Health Care)
+- Setup: Oversold dip in uptrend (RSI-2 < 10, above 200-day)
+- Last close US$234.82 · Stop US$197.37 (-15.95%) · Target US$291.0 · R:R 1.5
+- Estimated probability of profit: **45%** (stock's own record 12 trades, 42% wins)
+- Expected return per trade: 0.45% · Max hold 15 days
+- Next earnings: 2027-02-12
+
+**Track record so far:** 17 closed picks, 29% profitable, avg -1.37% per trade.
 
 _Historical hit rates of mechanical rules; not investment advice._
