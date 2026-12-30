@@ -2,13 +2,13 @@
   "market": "tsx",
   "market_label": "S&P/TSX 60",
   "currency": "C$",
-  "generated_utc": "2026-12-29 11:53",
-  "data_date": "2026-12-24",
+  "generated_utc": "2026-12-30 11:49",
+  "data_date": "2026-12-29",
   "offline_test": false,
   "universe_size": 58,
-  "signals_today": 2,
+  "signals_today": 5,
   "market_regime": {
-    "spy_close": 53.24,
+    "spy_close": 53.35,
     "spy_above_200d": true,
     "note": "Risk-on: S&P/TSX 60 above its 200-day average."
   },
@@ -20,63 +20,147 @@
   },
   "picks": [
     {
-      "ticker": "DOL.TO",
-      "name": "Dollarama Inc.",
-      "sector": "Consumer Staples",
+      "ticker": "CCL-B.TO",
+      "name": "CCL Industries Inc.",
+      "sector": "Consumer Cyclical",
       "setup": "reclaim",
       "setup_desc": "Pullback reclaim of 20-day EMA with MACD turning up",
-      "last_close": 222.75,
-      "stop": 213.72,
-      "target": 236.3,
+      "last_close": 104.24,
+      "stop": 100.44,
+      "target": 109.95,
       "reward_risk": 1.5,
-      "risk_pct": 4.06,
+      "risk_pct": 3.65,
       "max_hold_days": 15,
-      "prob_profit": 0.541,
-      "expected_return_pct": 0.71,
+      "prob_profit": 0.586,
+      "expected_return_pct": 0.67,
       "stock_history": {
-        "trades": 38,
-        "win_rate": 0.553,
-        "avg_return_pct": 0.8,
-        "profit_factor": 1.51
+        "trades": 22,
+        "win_rate": 0.636,
+        "avg_return_pct": 0.79,
+        "profit_factor": 1.49
       },
       "indicators": {
-        "rsi2": 90.5,
-        "rsi14": 55.0,
-        "pct_above_200d": 17.2,
-        "atr": 4.52
+        "rsi2": 94.6,
+        "rsi14": 56.6,
+        "pct_above_200d": 13.1,
+        "atr": 1.9
       },
-      "next_earnings": "2027-03-23"
+      "next_earnings": "2027-02-24"
     },
     {
-      "ticker": "MFC.TO",
-      "name": "Manulife Financial Corporation",
-      "sector": "Financial Services",
+      "ticker": "TRP.TO",
+      "name": "TC Energy Corporation",
+      "sector": "Energy",
+      "setup": "breakout",
+      "setup_desc": "55-day high breakout on 1.5x volume",
+      "last_close": 99.52,
+      "stop": 96.21,
+      "target": 104.48,
+      "reward_risk": 1.5,
+      "risk_pct": 3.32,
+      "max_hold_days": 15,
+      "prob_profit": 0.554,
+      "expected_return_pct": 0.56,
+      "stock_history": {
+        "trades": 4,
+        "win_rate": 0.75,
+        "avg_return_pct": 1.55,
+        "profit_factor": 2.78
+      },
+      "indicators": {
+        "rsi2": 99.5,
+        "rsi14": 72.1,
+        "pct_above_200d": 11.2,
+        "atr": 1.65
+      },
+      "next_earnings": "2027-02-12"
+    },
+    {
+      "ticker": "WCN.TO",
+      "name": "Waste Connections Inc.",
+      "sector": "Industrials",
       "setup": "reclaim",
       "setup_desc": "Pullback reclaim of 20-day EMA with MACD turning up",
-      "last_close": 58.83,
-      "stop": 56.89,
-      "target": 61.74,
+      "last_close": 253.37,
+      "stop": 243.19,
+      "target": 268.64,
       "reward_risk": 1.5,
-      "risk_pct": 3.29,
+      "risk_pct": 4.02,
       "max_hold_days": 15,
       "prob_profit": 0.492,
-      "expected_return_pct": 0.45,
+      "expected_return_pct": 0.23,
       "stock_history": {
         "trades": 23,
         "win_rate": 0.478,
-        "avg_return_pct": 0.42,
-        "profit_factor": 1.22
+        "avg_return_pct": 0.06,
+        "profit_factor": 1.04
       },
       "indicators": {
-        "rsi2": 94.7,
-        "rsi14": 48.8,
-        "pct_above_200d": 3.7,
-        "atr": 0.97
+        "rsi2": 97.7,
+        "rsi14": 51.1,
+        "pct_above_200d": 9.1,
+        "atr": 5.09
       },
-      "next_earnings": "2027-02-17"
+      "next_earnings": "2027-02-10"
     }
   ],
-  "runners_up": [],
+  "runners_up": [
+    {
+      "ticker": "CTC-A.TO",
+      "name": "Canadian Tire Corporation Limited",
+      "sector": "Consumer Cyclical",
+      "setup": "reclaim",
+      "setup_desc": "Pullback reclaim of 20-day EMA with MACD turning up",
+      "last_close": 215.67,
+      "stop": 206.66,
+      "target": 229.18,
+      "reward_risk": 1.5,
+      "risk_pct": 4.18,
+      "max_hold_days": 15,
+      "prob_profit": 0.556,
+      "expected_return_pct": 0.64,
+      "stock_history": {
+        "trades": 15,
+        "win_rate": 0.6,
+        "avg_return_pct": 0.79,
+        "profit_factor": 1.58
+      },
+      "indicators": {
+        "rsi2": 95.8,
+        "rsi14": 51.3,
+        "pct_above_200d": 11.3,
+        "atr": 4.5
+      },
+      "next_earnings": "2027-02-18"
+    },
+    {
+      "ticker": "MG.TO",
+      "name": "Magna International Inc.",
+      "sector": "Consumer Cyclical",
+      "setup": "reclaim",
+      "setup_desc": "Pullback reclaim of 20-day EMA with MACD turning up",
+      "last_close": 88.39,
+      "stop": 83.67,
+      "target": 95.47,
+      "reward_risk": 1.5,
+      "risk_pct": 5.34,
+      "max_hold_days": 15,
+      "prob_profit": 0.489,
+      "expected_return_pct": 0.13,
+      "stock_history": {
+        "trades": 15,
+        "win_rate": 0.467,
+        "avg_return_pct": -0.24,
+        "profit_factor": 0.91
+      },
+      "indicators": {
+        "rsi2": 77.9,
+        "rsi14": 50.5,
+        "pct_above_200d": 0.6,
+        "atr": 2.36
+      }
+    }
+  ],
   "skipped_for_earnings": [],
   "setup_stats_all_stocks": {
     "dip": {
@@ -85,21 +169,21 @@
       "avg_return_pct": 0.48
     },
     "reclaim": {
-      "trades": 1299,
-      "win_rate": 0.513,
+      "trades": 1300,
+      "win_rate": 0.512,
       "avg_return_pct": 0.5
     },
     "breakout": {
       "trades": 291,
-      "win_rate": 0.495,
-      "avg_return_pct": 0.27
+      "win_rate": 0.502,
+      "avg_return_pct": 0.3
     }
   },
   "track_record": {
-    "closed": 6,
-    "win_rate": 0.333,
-    "avg_return_pct": -0.87,
-    "open": 21
+    "closed": 8,
+    "win_rate": 0.5,
+    "avg_return_pct": 0.91,
+    "open": 22
   },
   "disclaimer": "Historical hit rates of mechanical rules; not investment advice."
 }
