@@ -1,0 +1,269 @@
+{
+  "market": "us",
+  "market_label": "S&P 500",
+  "currency": "US$",
+  "generated_utc": "2026-12-31 11:51",
+  "data_date": "2026-12-30",
+  "offline_test": false,
+  "universe_size": 500,
+  "signals_today": 17,
+  "market_regime": {
+    "spy_close": 729.61,
+    "spy_above_200d": false,
+    "note": "Caution: S&P 500 is below its 200-day average; long setups historically fail more often."
+  },
+  "rules": {
+    "entry": "next session open (or a limit near last close)",
+    "stop_atr": 2.0,
+    "target_atr": 3.0,
+    "max_hold_days": 15
+  },
+  "picks": [
+    {
+      "ticker": "VRTX",
+      "name": "Vertex Pharmaceuticals",
+      "sector": "Health Care",
+      "setup": "dip",
+      "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
+      "last_close": 513.85,
+      "stop": 487.84,
+      "target": 552.87,
+      "reward_risk": 1.5,
+      "risk_pct": 5.06,
+      "max_hold_days": 15,
+      "prob_profit": 0.572,
+      "expected_return_pct": 1.3,
+      "stock_history": {
+        "trades": 29,
+        "win_rate": 0.621,
+        "avg_return_pct": 1.72,
+        "profit_factor": 2.2
+      },
+      "indicators": {
+        "rsi2": 7.2,
+        "rsi14": 42.4,
+        "pct_above_200d": 4.4,
+        "atr": 13.01
+      },
+      "next_earnings": "2027-02-11"
+    },
+    {
+      "ticker": "FDS",
+      "name": "FactSet",
+      "sector": "Financials",
+      "setup": "reclaim",
+      "setup_desc": "Pullback reclaim of 20-day EMA with MACD turning up",
+      "last_close": 310.84,
+      "stop": 288.67,
+      "target": 344.09,
+      "reward_risk": 1.5,
+      "risk_pct": 7.13,
+      "max_hold_days": 15,
+      "prob_profit": 0.562,
+      "expected_return_pct": 0.9,
+      "stock_history": {
+        "trades": 15,
+        "win_rate": 0.667,
+        "avg_return_pct": 1.66,
+        "profit_factor": 2.14
+      },
+      "indicators": {
+        "rsi2": 60.9,
+        "rsi14": 49.3,
+        "pct_above_200d": 16.2,
+        "atr": 11.08
+      },
+      "next_earnings": "2027-03-30"
+    },
+    {
+      "ticker": "MNST",
+      "name": "Monster Beverage",
+      "sector": "Consumer Staples",
+      "setup": "dip",
+      "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
+      "last_close": 43.93,
+      "stop": 42.03,
+      "target": 46.78,
+      "reward_risk": 1.5,
+      "risk_pct": 4.33,
+      "max_hold_days": 15,
+      "prob_profit": 0.557,
+      "expected_return_pct": 1.1,
+      "stock_history": {
+        "trades": 23,
+        "win_rate": 0.609,
+        "avg_return_pct": 1.5,
+        "profit_factor": 2.03
+      },
+      "indicators": {
+        "rsi2": 9.8,
+        "rsi14": 48.6,
+        "pct_above_200d": 0.0,
+        "atr": 0.95
+      },
+      "next_earnings": "2027-02-25"
+    }
+  ],
+  "runners_up": [
+    {
+      "ticker": "META",
+      "name": "Meta Platforms",
+      "sector": "Communication Services",
+      "setup": "dip",
+      "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
+      "last_close": 705.19,
+      "stop": 661.67,
+      "target": 770.47,
+      "reward_risk": 1.5,
+      "risk_pct": 6.17,
+      "max_hold_days": 15,
+      "prob_profit": 0.532,
+      "expected_return_pct": 1.48,
+      "stock_history": {
+        "trades": 21,
+        "win_rate": 0.571,
+        "avg_return_pct": 2.19,
+        "profit_factor": 2.08
+      },
+      "indicators": {
+        "rsi2": 6.3,
+        "rsi14": 57.0,
+        "pct_above_200d": 11.9,
+        "atr": 21.76
+      }
+    },
+    {
+      "ticker": "TXN",
+      "name": "Texas Instruments",
+      "sector": "Information Technology",
+      "setup": "dip",
+      "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
+      "last_close": 287.08,
+      "stop": 263.49,
+      "target": 322.47,
+      "reward_risk": 1.5,
+      "risk_pct": 8.22,
+      "max_hold_days": 15,
+      "prob_profit": 0.504,
+      "expected_return_pct": 1.04,
+      "stock_history": {
+        "trades": 19,
+        "win_rate": 0.526,
+        "avg_return_pct": 1.48,
+        "profit_factor": 1.85
+      },
+      "indicators": {
+        "rsi2": 8.9,
+        "rsi14": 50.3,
+        "pct_above_200d": 4.8,
+        "atr": 11.8
+      }
+    },
+    {
+      "ticker": "ARES",
+      "name": "Ares Management",
+      "sector": "Financials",
+      "setup": "dip",
+      "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
+      "last_close": 127.3,
+      "stop": 119.38,
+      "target": 139.18,
+      "reward_risk": 1.5,
+      "risk_pct": 6.22,
+      "max_hold_days": 15,
+      "prob_profit": 0.504,
+      "expected_return_pct": 0.67,
+      "stock_history": {
+        "trades": 25,
+        "win_rate": 0.52,
+        "avg_return_pct": 0.78,
+        "profit_factor": 1.29
+      },
+      "indicators": {
+        "rsi2": 7.3,
+        "rsi14": 46.6,
+        "pct_above_200d": 4.0,
+        "atr": 3.96
+      }
+    },
+    {
+      "ticker": "PSA",
+      "name": "Public Storage",
+      "sector": "Real Estate",
+      "setup": "dip",
+      "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
+      "last_close": 321.7,
+      "stop": 311.47,
+      "target": 337.05,
+      "reward_risk": 1.5,
+      "risk_pct": 3.18,
+      "max_hold_days": 15,
+      "prob_profit": 0.49,
+      "expected_return_pct": 0.44,
+      "stock_history": {
+        "trades": 20,
+        "win_rate": 0.5,
+        "avg_return_pct": 0.41,
+        "profit_factor": 1.2
+      },
+      "indicators": {
+        "rsi2": 9.4,
+        "rsi14": 45.0,
+        "pct_above_200d": 5.5,
+        "atr": 5.12
+      }
+    },
+    {
+      "ticker": "RVTY",
+      "name": "Revvity",
+      "sector": "Health Care",
+      "setup": "dip",
+      "setup_desc": "Oversold dip in uptrend (RSI-2 < 10, above 200-day)",
+      "last_close": 156.12,
+      "stop": 147.36,
+      "target": 169.27,
+      "reward_risk": 1.5,
+      "risk_pct": 5.61,
+      "max_hold_days": 15,
+      "prob_profit": 0.488,
+      "expected_return_pct": 0.33,
+      "stock_history": {
+        "trades": 14,
+        "win_rate": 0.5,
+        "avg_return_pct": 0.16,
+        "profit_factor": 1.06
+      },
+      "indicators": {
+        "rsi2": 7.5,
+        "rsi14": 52.3,
+        "pct_above_200d": 27.3,
+        "atr": 4.38
+      }
+    }
+  ],
+  "skipped_for_earnings": [],
+  "setup_stats_all_stocks": {
+    "dip": {
+      "trades": 10521,
+      "win_rate": 0.477,
+      "avg_return_pct": 0.48
+    },
+    "reclaim": {
+      "trades": 9427,
+      "win_rate": 0.456,
+      "avg_return_pct": 0.15
+    },
+    "breakout": {
+      "trades": 2068,
+      "win_rate": 0.48,
+      "avg_return_pct": 0.5
+    }
+  },
+  "track_record": {
+    "closed": 19,
+    "win_rate": 0.368,
+    "avg_return_pct": -0.62,
+    "open": 26
+  },
+  "disclaimer": "Historical hit rates of mechanical rules; not investment advice."
+}
